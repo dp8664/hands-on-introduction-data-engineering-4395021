@@ -1,0 +1,305 @@
+[2026-06-09T10:06:24.938+0000] {processor.py:157} INFO - Started process (PID=74129) to work on /workspaces/hands-on-introduction-data-engineering-4395021/airflow/dags/basic_etl_dag.py
+[2026-06-09T10:06:24.939+0000] {processor.py:826} INFO - Processing file /workspaces/hands-on-introduction-data-engineering-4395021/airflow/dags/basic_etl_dag.py for tasks to queue
+[2026-06-09T10:06:24.939+0000] {logging_mixin.py:150} INFO - [2026-06-09T10:06:24.939+0000] {dagbag.py:541} INFO - Filling up the DagBag from /workspaces/hands-on-introduction-data-engineering-4395021/airflow/dags/basic_etl_dag.py
+[2026-06-09T10:06:25.202+0000] {processor.py:836} INFO - DAG(s) dict_keys(['DP_transform_dag']) retrieved from /workspaces/hands-on-introduction-data-engineering-4395021/airflow/dags/basic_etl_dag.py
+[2026-06-09T10:06:25.387+0000] {logging_mixin.py:150} INFO - [2026-06-09T10:06:25.387+0000] {dag.py:2742} INFO - Sync 1 DAGs
+[2026-06-09T10:06:25.402+0000] {logging_mixin.py:150} INFO - [2026-06-09T10:06:25.401+0000] {dag.py:3504} INFO - Setting next_dagrun for DP_transform_dag to None, run_after=None
+[2026-06-09T10:06:25.428+0000] {processor.py:179} INFO - Processing /workspaces/hands-on-introduction-data-engineering-4395021/airflow/dags/basic_etl_dag.py took 0.493 seconds
+[2026-06-09T10:06:56.589+0000] {processor.py:157} INFO - Started process (PID=74340) to work on /workspaces/hands-on-introduction-data-engineering-4395021/airflow/dags/basic_etl_dag.py
+[2026-06-09T10:06:56.590+0000] {processor.py:826} INFO - Processing file /workspaces/hands-on-introduction-data-engineering-4395021/airflow/dags/basic_etl_dag.py for tasks to queue
+[2026-06-09T10:06:56.590+0000] {logging_mixin.py:150} INFO - [2026-06-09T10:06:56.590+0000] {dagbag.py:541} INFO - Filling up the DagBag from /workspaces/hands-on-introduction-data-engineering-4395021/airflow/dags/basic_etl_dag.py
+[2026-06-09T10:06:56.855+0000] {processor.py:836} INFO - DAG(s) dict_keys(['DP_transform_dag']) retrieved from /workspaces/hands-on-introduction-data-engineering-4395021/airflow/dags/basic_etl_dag.py
+[2026-06-09T10:06:56.865+0000] {logging_mixin.py:150} INFO - [2026-06-09T10:06:56.865+0000] {dag.py:2742} INFO - Sync 1 DAGs
+[2026-06-09T10:06:56.987+0000] {logging_mixin.py:150} INFO - [2026-06-09T10:06:56.987+0000] {dag.py:3504} INFO - Setting next_dagrun for DP_transform_dag to None, run_after=None
+[2026-06-09T10:06:57.006+0000] {processor.py:179} INFO - Processing /workspaces/hands-on-introduction-data-engineering-4395021/airflow/dags/basic_etl_dag.py took 0.420 seconds
+[2026-06-09T10:07:38.565+0000] {processor.py:157} INFO - Started process (PID=74619) to work on /workspaces/hands-on-introduction-data-engineering-4395021/airflow/dags/basic_etl_dag.py
+[2026-06-09T10:07:38.565+0000] {processor.py:826} INFO - Processing file /workspaces/hands-on-introduction-data-engineering-4395021/airflow/dags/basic_etl_dag.py for tasks to queue
+[2026-06-09T10:07:38.566+0000] {logging_mixin.py:150} INFO - [2026-06-09T10:07:38.566+0000] {dagbag.py:541} INFO - Filling up the DagBag from /workspaces/hands-on-introduction-data-engineering-4395021/airflow/dags/basic_etl_dag.py
+[2026-06-09T10:07:38.867+0000] {processor.py:836} INFO - DAG(s) dict_keys(['DP_transform_dag']) retrieved from /workspaces/hands-on-introduction-data-engineering-4395021/airflow/dags/basic_etl_dag.py
+[2026-06-09T10:07:38.872+0000] {logging_mixin.py:150} INFO - [2026-06-09T10:07:38.872+0000] {dag.py:2742} INFO - Sync 1 DAGs
+[2026-06-09T10:07:38.992+0000] {logging_mixin.py:150} INFO - [2026-06-09T10:07:38.992+0000] {dag.py:3504} INFO - Setting next_dagrun for DP_transform_dag to None, run_after=None
+[2026-06-09T10:07:39.012+0000] {processor.py:179} INFO - Processing /workspaces/hands-on-introduction-data-engineering-4395021/airflow/dags/basic_etl_dag.py took 0.449 seconds
+[2026-06-09T10:08:25.108+0000] {processor.py:157} INFO - Started process (PID=74954) to work on /workspaces/hands-on-introduction-data-engineering-4395021/airflow/dags/basic_etl_dag.py
+[2026-06-09T10:08:25.109+0000] {processor.py:826} INFO - Processing file /workspaces/hands-on-introduction-data-engineering-4395021/airflow/dags/basic_etl_dag.py for tasks to queue
+[2026-06-09T10:08:25.109+0000] {logging_mixin.py:150} INFO - [2026-06-09T10:08:25.109+0000] {dagbag.py:541} INFO - Filling up the DagBag from /workspaces/hands-on-introduction-data-engineering-4395021/airflow/dags/basic_etl_dag.py
+[2026-06-09T10:08:25.381+0000] {processor.py:836} INFO - DAG(s) dict_keys(['dp_ETL_dag']) retrieved from /workspaces/hands-on-introduction-data-engineering-4395021/airflow/dags/basic_etl_dag.py
+[2026-06-09T10:08:25.564+0000] {logging_mixin.py:150} INFO - [2026-06-09T10:08:25.563+0000] {manager.py:504} INFO - Created Permission View: can delete on DAG:dp_ETL_dag
+[2026-06-09T10:08:25.572+0000] {logging_mixin.py:150} INFO - [2026-06-09T10:08:25.572+0000] {manager.py:504} INFO - Created Permission View: can read on DAG:dp_ETL_dag
+[2026-06-09T10:08:25.578+0000] {logging_mixin.py:150} INFO - [2026-06-09T10:08:25.578+0000] {manager.py:504} INFO - Created Permission View: can edit on DAG:dp_ETL_dag
+[2026-06-09T10:08:25.587+0000] {logging_mixin.py:150} INFO - [2026-06-09T10:08:25.587+0000] {dag.py:2742} INFO - Sync 1 DAGs
+[2026-06-09T10:08:25.594+0000] {logging_mixin.py:150} INFO - [2026-06-09T10:08:25.593+0000] {dag.py:2763} INFO - Creating ORM DAG for dp_ETL_dag
+[2026-06-09T10:08:25.602+0000] {logging_mixin.py:150} INFO - [2026-06-09T10:08:25.601+0000] {dag.py:3504} INFO - Setting next_dagrun for dp_ETL_dag to None, run_after=None
+[2026-06-09T10:08:25.621+0000] {processor.py:179} INFO - Processing /workspaces/hands-on-introduction-data-engineering-4395021/airflow/dags/basic_etl_dag.py took 0.516 seconds
+[2026-06-09T10:09:14.240+0000] {processor.py:157} INFO - Started process (PID=75281) to work on /workspaces/hands-on-introduction-data-engineering-4395021/airflow/dags/basic_etl_dag.py
+[2026-06-09T10:09:14.241+0000] {processor.py:826} INFO - Processing file /workspaces/hands-on-introduction-data-engineering-4395021/airflow/dags/basic_etl_dag.py for tasks to queue
+[2026-06-09T10:09:14.242+0000] {logging_mixin.py:150} INFO - [2026-06-09T10:09:14.241+0000] {dagbag.py:541} INFO - Filling up the DagBag from /workspaces/hands-on-introduction-data-engineering-4395021/airflow/dags/basic_etl_dag.py
+[2026-06-09T10:09:14.506+0000] {processor.py:836} INFO - DAG(s) dict_keys(['dp_ETL_dag']) retrieved from /workspaces/hands-on-introduction-data-engineering-4395021/airflow/dags/basic_etl_dag.py
+[2026-06-09T10:09:14.520+0000] {logging_mixin.py:150} INFO - [2026-06-09T10:09:14.520+0000] {dag.py:2742} INFO - Sync 1 DAGs
+[2026-06-09T10:09:14.534+0000] {logging_mixin.py:150} INFO - [2026-06-09T10:09:14.534+0000] {dag.py:3504} INFO - Setting next_dagrun for dp_ETL_dag to None, run_after=None
+[2026-06-09T10:09:14.550+0000] {processor.py:179} INFO - Processing /workspaces/hands-on-introduction-data-engineering-4395021/airflow/dags/basic_etl_dag.py took 0.312 seconds
+[2026-06-09T10:10:12.063+0000] {processor.py:157} INFO - Started process (PID=75680) to work on /workspaces/hands-on-introduction-data-engineering-4395021/airflow/dags/basic_etl_dag.py
+[2026-06-09T10:10:12.063+0000] {processor.py:826} INFO - Processing file /workspaces/hands-on-introduction-data-engineering-4395021/airflow/dags/basic_etl_dag.py for tasks to queue
+[2026-06-09T10:10:12.064+0000] {logging_mixin.py:150} INFO - [2026-06-09T10:10:12.064+0000] {dagbag.py:541} INFO - Filling up the DagBag from /workspaces/hands-on-introduction-data-engineering-4395021/airflow/dags/basic_etl_dag.py
+[2026-06-09T10:10:12.328+0000] {processor.py:836} INFO - DAG(s) dict_keys(['dp_ETL_dag']) retrieved from /workspaces/hands-on-introduction-data-engineering-4395021/airflow/dags/basic_etl_dag.py
+[2026-06-09T10:10:12.340+0000] {logging_mixin.py:150} INFO - [2026-06-09T10:10:12.340+0000] {dag.py:2742} INFO - Sync 1 DAGs
+[2026-06-09T10:10:12.465+0000] {logging_mixin.py:150} INFO - [2026-06-09T10:10:12.465+0000] {dag.py:3504} INFO - Setting next_dagrun for dp_ETL_dag to None, run_after=None
+[2026-06-09T10:10:12.480+0000] {processor.py:179} INFO - Processing /workspaces/hands-on-introduction-data-engineering-4395021/airflow/dags/basic_etl_dag.py took 0.421 seconds
+[2026-06-09T10:10:57.211+0000] {processor.py:157} INFO - Started process (PID=75978) to work on /workspaces/hands-on-introduction-data-engineering-4395021/airflow/dags/basic_etl_dag.py
+[2026-06-09T10:10:57.212+0000] {processor.py:826} INFO - Processing file /workspaces/hands-on-introduction-data-engineering-4395021/airflow/dags/basic_etl_dag.py for tasks to queue
+[2026-06-09T10:10:57.213+0000] {logging_mixin.py:150} INFO - [2026-06-09T10:10:57.213+0000] {dagbag.py:541} INFO - Filling up the DagBag from /workspaces/hands-on-introduction-data-engineering-4395021/airflow/dags/basic_etl_dag.py
+[2026-06-09T10:10:57.476+0000] {processor.py:836} INFO - DAG(s) dict_keys(['dp_ETL_dag']) retrieved from /workspaces/hands-on-introduction-data-engineering-4395021/airflow/dags/basic_etl_dag.py
+[2026-06-09T10:10:57.487+0000] {logging_mixin.py:150} INFO - [2026-06-09T10:10:57.487+0000] {dag.py:2742} INFO - Sync 1 DAGs
+[2026-06-09T10:10:57.503+0000] {logging_mixin.py:150} INFO - [2026-06-09T10:10:57.502+0000] {dag.py:3504} INFO - Setting next_dagrun for dp_ETL_dag to None, run_after=None
+[2026-06-09T10:10:57.522+0000] {processor.py:179} INFO - Processing /workspaces/hands-on-introduction-data-engineering-4395021/airflow/dags/basic_etl_dag.py took 0.314 seconds
+[2026-06-09T10:11:39.515+0000] {processor.py:157} INFO - Started process (PID=76259) to work on /workspaces/hands-on-introduction-data-engineering-4395021/airflow/dags/basic_etl_dag.py
+[2026-06-09T10:11:39.516+0000] {processor.py:826} INFO - Processing file /workspaces/hands-on-introduction-data-engineering-4395021/airflow/dags/basic_etl_dag.py for tasks to queue
+[2026-06-09T10:11:39.516+0000] {logging_mixin.py:150} INFO - [2026-06-09T10:11:39.516+0000] {dagbag.py:541} INFO - Filling up the DagBag from /workspaces/hands-on-introduction-data-engineering-4395021/airflow/dags/basic_etl_dag.py
+[2026-06-09T10:11:39.768+0000] {processor.py:836} INFO - DAG(s) dict_keys(['dp_ETL_dag']) retrieved from /workspaces/hands-on-introduction-data-engineering-4395021/airflow/dags/basic_etl_dag.py
+[2026-06-09T10:11:39.779+0000] {logging_mixin.py:150} INFO - [2026-06-09T10:11:39.779+0000] {dag.py:2742} INFO - Sync 1 DAGs
+[2026-06-09T10:11:39.922+0000] {logging_mixin.py:150} INFO - [2026-06-09T10:11:39.922+0000] {dag.py:3504} INFO - Setting next_dagrun for dp_ETL_dag to None, run_after=None
+[2026-06-09T10:11:39.936+0000] {processor.py:179} INFO - Processing /workspaces/hands-on-introduction-data-engineering-4395021/airflow/dags/basic_etl_dag.py took 0.425 seconds
+[2026-06-09T10:12:20.872+0000] {processor.py:157} INFO - Started process (PID=76532) to work on /workspaces/hands-on-introduction-data-engineering-4395021/airflow/dags/basic_etl_dag.py
+[2026-06-09T10:12:20.873+0000] {processor.py:826} INFO - Processing file /workspaces/hands-on-introduction-data-engineering-4395021/airflow/dags/basic_etl_dag.py for tasks to queue
+[2026-06-09T10:12:20.874+0000] {logging_mixin.py:150} INFO - [2026-06-09T10:12:20.874+0000] {dagbag.py:541} INFO - Filling up the DagBag from /workspaces/hands-on-introduction-data-engineering-4395021/airflow/dags/basic_etl_dag.py
+[2026-06-09T10:12:21.135+0000] {processor.py:836} INFO - DAG(s) dict_keys(['dp_ETL_dag']) retrieved from /workspaces/hands-on-introduction-data-engineering-4395021/airflow/dags/basic_etl_dag.py
+[2026-06-09T10:12:21.146+0000] {logging_mixin.py:150} INFO - [2026-06-09T10:12:21.146+0000] {dag.py:2742} INFO - Sync 1 DAGs
+[2026-06-09T10:12:21.161+0000] {logging_mixin.py:150} INFO - [2026-06-09T10:12:21.161+0000] {dag.py:3504} INFO - Setting next_dagrun for dp_ETL_dag to None, run_after=None
+[2026-06-09T10:12:21.177+0000] {processor.py:179} INFO - Processing /workspaces/hands-on-introduction-data-engineering-4395021/airflow/dags/basic_etl_dag.py took 0.307 seconds
+[2026-06-09T10:13:04.014+0000] {processor.py:157} INFO - Started process (PID=76825) to work on /workspaces/hands-on-introduction-data-engineering-4395021/airflow/dags/basic_etl_dag.py
+[2026-06-09T10:13:04.015+0000] {processor.py:826} INFO - Processing file /workspaces/hands-on-introduction-data-engineering-4395021/airflow/dags/basic_etl_dag.py for tasks to queue
+[2026-06-09T10:13:04.016+0000] {logging_mixin.py:150} INFO - [2026-06-09T10:13:04.016+0000] {dagbag.py:541} INFO - Filling up the DagBag from /workspaces/hands-on-introduction-data-engineering-4395021/airflow/dags/basic_etl_dag.py
+[2026-06-09T10:13:04.279+0000] {processor.py:836} INFO - DAG(s) dict_keys(['dp_ETL_dag']) retrieved from /workspaces/hands-on-introduction-data-engineering-4395021/airflow/dags/basic_etl_dag.py
+[2026-06-09T10:13:04.290+0000] {logging_mixin.py:150} INFO - [2026-06-09T10:13:04.289+0000] {dag.py:2742} INFO - Sync 1 DAGs
+[2026-06-09T10:13:04.411+0000] {logging_mixin.py:150} INFO - [2026-06-09T10:13:04.411+0000] {dag.py:3504} INFO - Setting next_dagrun for dp_ETL_dag to None, run_after=None
+[2026-06-09T10:13:04.432+0000] {processor.py:179} INFO - Processing /workspaces/hands-on-introduction-data-engineering-4395021/airflow/dags/basic_etl_dag.py took 0.420 seconds
+[2026-06-09T10:13:43.926+0000] {processor.py:157} INFO - Started process (PID=77094) to work on /workspaces/hands-on-introduction-data-engineering-4395021/airflow/dags/basic_etl_dag.py
+[2026-06-09T10:13:43.927+0000] {processor.py:826} INFO - Processing file /workspaces/hands-on-introduction-data-engineering-4395021/airflow/dags/basic_etl_dag.py for tasks to queue
+[2026-06-09T10:13:43.928+0000] {logging_mixin.py:150} INFO - [2026-06-09T10:13:43.928+0000] {dagbag.py:541} INFO - Filling up the DagBag from /workspaces/hands-on-introduction-data-engineering-4395021/airflow/dags/basic_etl_dag.py
+[2026-06-09T10:13:44.340+0000] {processor.py:836} INFO - DAG(s) dict_keys(['dp_ETL_dag']) retrieved from /workspaces/hands-on-introduction-data-engineering-4395021/airflow/dags/basic_etl_dag.py
+[2026-06-09T10:13:44.348+0000] {logging_mixin.py:150} INFO - [2026-06-09T10:13:44.348+0000] {dag.py:2742} INFO - Sync 1 DAGs
+[2026-06-09T10:13:44.361+0000] {logging_mixin.py:150} INFO - [2026-06-09T10:13:44.361+0000] {dag.py:3504} INFO - Setting next_dagrun for dp_ETL_dag to None, run_after=None
+[2026-06-09T10:13:44.375+0000] {processor.py:179} INFO - Processing /workspaces/hands-on-introduction-data-engineering-4395021/airflow/dags/basic_etl_dag.py took 0.452 seconds
+[2026-06-09T10:14:21.817+0000] {processor.py:157} INFO - Started process (PID=77349) to work on /workspaces/hands-on-introduction-data-engineering-4395021/airflow/dags/basic_etl_dag.py
+[2026-06-09T10:14:21.818+0000] {processor.py:826} INFO - Processing file /workspaces/hands-on-introduction-data-engineering-4395021/airflow/dags/basic_etl_dag.py for tasks to queue
+[2026-06-09T10:14:21.818+0000] {logging_mixin.py:150} INFO - [2026-06-09T10:14:21.818+0000] {dagbag.py:541} INFO - Filling up the DagBag from /workspaces/hands-on-introduction-data-engineering-4395021/airflow/dags/basic_etl_dag.py
+[2026-06-09T10:14:22.187+0000] {processor.py:836} INFO - DAG(s) dict_keys(['dp_ETL_dag']) retrieved from /workspaces/hands-on-introduction-data-engineering-4395021/airflow/dags/basic_etl_dag.py
+[2026-06-09T10:14:22.195+0000] {logging_mixin.py:150} INFO - [2026-06-09T10:14:22.195+0000] {dag.py:2742} INFO - Sync 1 DAGs
+[2026-06-09T10:14:22.214+0000] {logging_mixin.py:150} INFO - [2026-06-09T10:14:22.214+0000] {dag.py:3504} INFO - Setting next_dagrun for dp_ETL_dag to None, run_after=None
+[2026-06-09T10:14:22.229+0000] {processor.py:179} INFO - Processing /workspaces/hands-on-introduction-data-engineering-4395021/airflow/dags/basic_etl_dag.py took 0.415 seconds
+[2026-06-09T10:15:04.693+0000] {processor.py:157} INFO - Started process (PID=77641) to work on /workspaces/hands-on-introduction-data-engineering-4395021/airflow/dags/basic_etl_dag.py
+[2026-06-09T10:15:04.695+0000] {processor.py:826} INFO - Processing file /workspaces/hands-on-introduction-data-engineering-4395021/airflow/dags/basic_etl_dag.py for tasks to queue
+[2026-06-09T10:15:04.696+0000] {logging_mixin.py:150} INFO - [2026-06-09T10:15:04.696+0000] {dagbag.py:541} INFO - Filling up the DagBag from /workspaces/hands-on-introduction-data-engineering-4395021/airflow/dags/basic_etl_dag.py
+[2026-06-09T10:15:04.980+0000] {processor.py:836} INFO - DAG(s) dict_keys(['dp_ETL_dag']) retrieved from /workspaces/hands-on-introduction-data-engineering-4395021/airflow/dags/basic_etl_dag.py
+[2026-06-09T10:15:04.991+0000] {logging_mixin.py:150} INFO - [2026-06-09T10:15:04.991+0000] {dag.py:2742} INFO - Sync 1 DAGs
+[2026-06-09T10:15:05.117+0000] {logging_mixin.py:150} INFO - [2026-06-09T10:15:05.117+0000] {dag.py:3504} INFO - Setting next_dagrun for dp_ETL_dag to None, run_after=None
+[2026-06-09T10:15:05.133+0000] {processor.py:179} INFO - Processing /workspaces/hands-on-introduction-data-engineering-4395021/airflow/dags/basic_etl_dag.py took 0.444 seconds
+[2026-06-09T10:15:51.381+0000] {processor.py:157} INFO - Started process (PID=77948) to work on /workspaces/hands-on-introduction-data-engineering-4395021/airflow/dags/basic_etl_dag.py
+[2026-06-09T10:15:51.382+0000] {processor.py:826} INFO - Processing file /workspaces/hands-on-introduction-data-engineering-4395021/airflow/dags/basic_etl_dag.py for tasks to queue
+[2026-06-09T10:15:51.382+0000] {logging_mixin.py:150} INFO - [2026-06-09T10:15:51.382+0000] {dagbag.py:541} INFO - Filling up the DagBag from /workspaces/hands-on-introduction-data-engineering-4395021/airflow/dags/basic_etl_dag.py
+[2026-06-09T10:15:51.768+0000] {processor.py:836} INFO - DAG(s) dict_keys(['dp_ETL_dag']) retrieved from /workspaces/hands-on-introduction-data-engineering-4395021/airflow/dags/basic_etl_dag.py
+[2026-06-09T10:15:51.776+0000] {logging_mixin.py:150} INFO - [2026-06-09T10:15:51.776+0000] {dag.py:2742} INFO - Sync 1 DAGs
+[2026-06-09T10:15:51.788+0000] {logging_mixin.py:150} INFO - [2026-06-09T10:15:51.788+0000] {dag.py:3504} INFO - Setting next_dagrun for dp_ETL_dag to None, run_after=None
+[2026-06-09T10:15:51.806+0000] {processor.py:179} INFO - Processing /workspaces/hands-on-introduction-data-engineering-4395021/airflow/dags/basic_etl_dag.py took 0.428 seconds
+[2026-06-09T10:16:32.752+0000] {processor.py:157} INFO - Started process (PID=78222) to work on /workspaces/hands-on-introduction-data-engineering-4395021/airflow/dags/basic_etl_dag.py
+[2026-06-09T10:16:32.753+0000] {processor.py:826} INFO - Processing file /workspaces/hands-on-introduction-data-engineering-4395021/airflow/dags/basic_etl_dag.py for tasks to queue
+[2026-06-09T10:16:32.754+0000] {logging_mixin.py:150} INFO - [2026-06-09T10:16:32.753+0000] {dagbag.py:541} INFO - Filling up the DagBag from /workspaces/hands-on-introduction-data-engineering-4395021/airflow/dags/basic_etl_dag.py
+[2026-06-09T10:16:33.118+0000] {processor.py:836} INFO - DAG(s) dict_keys(['dp_ETL_dag']) retrieved from /workspaces/hands-on-introduction-data-engineering-4395021/airflow/dags/basic_etl_dag.py
+[2026-06-09T10:16:33.126+0000] {logging_mixin.py:150} INFO - [2026-06-09T10:16:33.126+0000] {dag.py:2742} INFO - Sync 1 DAGs
+[2026-06-09T10:16:33.140+0000] {logging_mixin.py:150} INFO - [2026-06-09T10:16:33.140+0000] {dag.py:3504} INFO - Setting next_dagrun for dp_ETL_dag to None, run_after=None
+[2026-06-09T10:16:33.155+0000] {processor.py:179} INFO - Processing /workspaces/hands-on-introduction-data-engineering-4395021/airflow/dags/basic_etl_dag.py took 0.405 seconds
+[2026-06-09T10:17:11.623+0000] {processor.py:157} INFO - Started process (PID=78485) to work on /workspaces/hands-on-introduction-data-engineering-4395021/airflow/dags/basic_etl_dag.py
+[2026-06-09T10:17:11.630+0000] {processor.py:826} INFO - Processing file /workspaces/hands-on-introduction-data-engineering-4395021/airflow/dags/basic_etl_dag.py for tasks to queue
+[2026-06-09T10:17:11.631+0000] {logging_mixin.py:150} INFO - [2026-06-09T10:17:11.631+0000] {dagbag.py:541} INFO - Filling up the DagBag from /workspaces/hands-on-introduction-data-engineering-4395021/airflow/dags/basic_etl_dag.py
+[2026-06-09T10:17:12.007+0000] {processor.py:836} INFO - DAG(s) dict_keys(['dp_ETL_dag']) retrieved from /workspaces/hands-on-introduction-data-engineering-4395021/airflow/dags/basic_etl_dag.py
+[2026-06-09T10:17:12.018+0000] {logging_mixin.py:150} INFO - [2026-06-09T10:17:12.018+0000] {dag.py:2742} INFO - Sync 1 DAGs
+[2026-06-09T10:17:12.031+0000] {logging_mixin.py:150} INFO - [2026-06-09T10:17:12.031+0000] {dag.py:3504} INFO - Setting next_dagrun for dp_ETL_dag to None, run_after=None
+[2026-06-09T10:17:12.046+0000] {processor.py:179} INFO - Processing /workspaces/hands-on-introduction-data-engineering-4395021/airflow/dags/basic_etl_dag.py took 0.426 seconds
+[2026-06-09T10:17:55.158+0000] {processor.py:157} INFO - Started process (PID=78778) to work on /workspaces/hands-on-introduction-data-engineering-4395021/airflow/dags/basic_etl_dag.py
+[2026-06-09T10:17:55.158+0000] {processor.py:826} INFO - Processing file /workspaces/hands-on-introduction-data-engineering-4395021/airflow/dags/basic_etl_dag.py for tasks to queue
+[2026-06-09T10:17:55.159+0000] {logging_mixin.py:150} INFO - [2026-06-09T10:17:55.159+0000] {dagbag.py:541} INFO - Filling up the DagBag from /workspaces/hands-on-introduction-data-engineering-4395021/airflow/dags/basic_etl_dag.py
+[2026-06-09T10:17:55.529+0000] {processor.py:836} INFO - DAG(s) dict_keys(['dp_ETL_dag']) retrieved from /workspaces/hands-on-introduction-data-engineering-4395021/airflow/dags/basic_etl_dag.py
+[2026-06-09T10:17:55.537+0000] {logging_mixin.py:150} INFO - [2026-06-09T10:17:55.537+0000] {dag.py:2742} INFO - Sync 1 DAGs
+[2026-06-09T10:17:55.551+0000] {logging_mixin.py:150} INFO - [2026-06-09T10:17:55.551+0000] {dag.py:3504} INFO - Setting next_dagrun for dp_ETL_dag to None, run_after=None
+[2026-06-09T10:17:55.566+0000] {processor.py:179} INFO - Processing /workspaces/hands-on-introduction-data-engineering-4395021/airflow/dags/basic_etl_dag.py took 0.411 seconds
+[2026-06-09T10:18:36.965+0000] {processor.py:157} INFO - Started process (PID=79058) to work on /workspaces/hands-on-introduction-data-engineering-4395021/airflow/dags/basic_etl_dag.py
+[2026-06-09T10:18:36.966+0000] {processor.py:826} INFO - Processing file /workspaces/hands-on-introduction-data-engineering-4395021/airflow/dags/basic_etl_dag.py for tasks to queue
+[2026-06-09T10:18:36.966+0000] {logging_mixin.py:150} INFO - [2026-06-09T10:18:36.966+0000] {dagbag.py:541} INFO - Filling up the DagBag from /workspaces/hands-on-introduction-data-engineering-4395021/airflow/dags/basic_etl_dag.py
+[2026-06-09T10:18:37.380+0000] {processor.py:836} INFO - DAG(s) dict_keys(['dp_ETL_dag']) retrieved from /workspaces/hands-on-introduction-data-engineering-4395021/airflow/dags/basic_etl_dag.py
+[2026-06-09T10:18:37.389+0000] {logging_mixin.py:150} INFO - [2026-06-09T10:18:37.389+0000] {dag.py:2742} INFO - Sync 1 DAGs
+[2026-06-09T10:18:37.404+0000] {logging_mixin.py:150} INFO - [2026-06-09T10:18:37.404+0000] {dag.py:3504} INFO - Setting next_dagrun for dp_ETL_dag to None, run_after=None
+[2026-06-09T10:18:37.422+0000] {processor.py:179} INFO - Processing /workspaces/hands-on-introduction-data-engineering-4395021/airflow/dags/basic_etl_dag.py took 0.460 seconds
+[2026-06-09T10:19:18.612+0000] {processor.py:157} INFO - Started process (PID=79336) to work on /workspaces/hands-on-introduction-data-engineering-4395021/airflow/dags/basic_etl_dag.py
+[2026-06-09T10:19:18.613+0000] {processor.py:826} INFO - Processing file /workspaces/hands-on-introduction-data-engineering-4395021/airflow/dags/basic_etl_dag.py for tasks to queue
+[2026-06-09T10:19:18.613+0000] {logging_mixin.py:150} INFO - [2026-06-09T10:19:18.613+0000] {dagbag.py:541} INFO - Filling up the DagBag from /workspaces/hands-on-introduction-data-engineering-4395021/airflow/dags/basic_etl_dag.py
+[2026-06-09T10:19:19.030+0000] {processor.py:836} INFO - DAG(s) dict_keys(['dp_ETL_dag']) retrieved from /workspaces/hands-on-introduction-data-engineering-4395021/airflow/dags/basic_etl_dag.py
+[2026-06-09T10:19:19.038+0000] {logging_mixin.py:150} INFO - [2026-06-09T10:19:19.038+0000] {dag.py:2742} INFO - Sync 1 DAGs
+[2026-06-09T10:19:19.051+0000] {logging_mixin.py:150} INFO - [2026-06-09T10:19:19.051+0000] {dag.py:3504} INFO - Setting next_dagrun for dp_ETL_dag to None, run_after=None
+[2026-06-09T10:19:19.067+0000] {processor.py:179} INFO - Processing /workspaces/hands-on-introduction-data-engineering-4395021/airflow/dags/basic_etl_dag.py took 0.458 seconds
+[2026-06-09T10:20:02.699+0000] {processor.py:157} INFO - Started process (PID=79631) to work on /workspaces/hands-on-introduction-data-engineering-4395021/airflow/dags/basic_etl_dag.py
+[2026-06-09T10:20:02.699+0000] {processor.py:826} INFO - Processing file /workspaces/hands-on-introduction-data-engineering-4395021/airflow/dags/basic_etl_dag.py for tasks to queue
+[2026-06-09T10:20:02.700+0000] {logging_mixin.py:150} INFO - [2026-06-09T10:20:02.700+0000] {dagbag.py:541} INFO - Filling up the DagBag from /workspaces/hands-on-introduction-data-engineering-4395021/airflow/dags/basic_etl_dag.py
+[2026-06-09T10:20:03.087+0000] {processor.py:836} INFO - DAG(s) dict_keys(['dp_ETL_dag']) retrieved from /workspaces/hands-on-introduction-data-engineering-4395021/airflow/dags/basic_etl_dag.py
+[2026-06-09T10:20:03.101+0000] {logging_mixin.py:150} INFO - [2026-06-09T10:20:03.101+0000] {dag.py:2742} INFO - Sync 1 DAGs
+[2026-06-09T10:20:03.123+0000] {logging_mixin.py:150} INFO - [2026-06-09T10:20:03.123+0000] {dag.py:3504} INFO - Setting next_dagrun for dp_ETL_dag to None, run_after=None
+[2026-06-09T10:20:03.157+0000] {processor.py:179} INFO - Processing /workspaces/hands-on-introduction-data-engineering-4395021/airflow/dags/basic_etl_dag.py took 0.462 seconds
+[2026-06-09T10:20:44.974+0000] {processor.py:157} INFO - Started process (PID=79905) to work on /workspaces/hands-on-introduction-data-engineering-4395021/airflow/dags/basic_etl_dag.py
+[2026-06-09T10:20:44.975+0000] {processor.py:826} INFO - Processing file /workspaces/hands-on-introduction-data-engineering-4395021/airflow/dags/basic_etl_dag.py for tasks to queue
+[2026-06-09T10:20:44.975+0000] {logging_mixin.py:150} INFO - [2026-06-09T10:20:44.975+0000] {dagbag.py:541} INFO - Filling up the DagBag from /workspaces/hands-on-introduction-data-engineering-4395021/airflow/dags/basic_etl_dag.py
+[2026-06-09T10:20:45.393+0000] {processor.py:836} INFO - DAG(s) dict_keys(['dp_ETL_dag']) retrieved from /workspaces/hands-on-introduction-data-engineering-4395021/airflow/dags/basic_etl_dag.py
+[2026-06-09T10:20:45.404+0000] {logging_mixin.py:150} INFO - [2026-06-09T10:20:45.404+0000] {dag.py:2742} INFO - Sync 1 DAGs
+[2026-06-09T10:20:45.421+0000] {logging_mixin.py:150} INFO - [2026-06-09T10:20:45.421+0000] {dag.py:3504} INFO - Setting next_dagrun for dp_ETL_dag to None, run_after=None
+[2026-06-09T10:20:45.436+0000] {processor.py:179} INFO - Processing /workspaces/hands-on-introduction-data-engineering-4395021/airflow/dags/basic_etl_dag.py took 0.465 seconds
+[2026-06-09T10:21:28.968+0000] {processor.py:157} INFO - Started process (PID=80206) to work on /workspaces/hands-on-introduction-data-engineering-4395021/airflow/dags/basic_etl_dag.py
+[2026-06-09T10:21:28.969+0000] {processor.py:826} INFO - Processing file /workspaces/hands-on-introduction-data-engineering-4395021/airflow/dags/basic_etl_dag.py for tasks to queue
+[2026-06-09T10:21:28.970+0000] {logging_mixin.py:150} INFO - [2026-06-09T10:21:28.969+0000] {dagbag.py:541} INFO - Filling up the DagBag from /workspaces/hands-on-introduction-data-engineering-4395021/airflow/dags/basic_etl_dag.py
+[2026-06-09T10:21:29.340+0000] {processor.py:836} INFO - DAG(s) dict_keys(['dp_ETL_dag']) retrieved from /workspaces/hands-on-introduction-data-engineering-4395021/airflow/dags/basic_etl_dag.py
+[2026-06-09T10:21:29.349+0000] {logging_mixin.py:150} INFO - [2026-06-09T10:21:29.349+0000] {dag.py:2742} INFO - Sync 1 DAGs
+[2026-06-09T10:21:29.361+0000] {logging_mixin.py:150} INFO - [2026-06-09T10:21:29.361+0000] {dag.py:3504} INFO - Setting next_dagrun for dp_ETL_dag to None, run_after=None
+[2026-06-09T10:21:29.376+0000] {processor.py:179} INFO - Processing /workspaces/hands-on-introduction-data-engineering-4395021/airflow/dags/basic_etl_dag.py took 0.410 seconds
+[2026-06-09T10:22:12.469+0000] {processor.py:157} INFO - Started process (PID=80493) to work on /workspaces/hands-on-introduction-data-engineering-4395021/airflow/dags/basic_etl_dag.py
+[2026-06-09T10:22:12.470+0000] {processor.py:826} INFO - Processing file /workspaces/hands-on-introduction-data-engineering-4395021/airflow/dags/basic_etl_dag.py for tasks to queue
+[2026-06-09T10:22:12.471+0000] {logging_mixin.py:150} INFO - [2026-06-09T10:22:12.471+0000] {dagbag.py:541} INFO - Filling up the DagBag from /workspaces/hands-on-introduction-data-engineering-4395021/airflow/dags/basic_etl_dag.py
+[2026-06-09T10:22:12.844+0000] {processor.py:836} INFO - DAG(s) dict_keys(['dp_ETL_dag']) retrieved from /workspaces/hands-on-introduction-data-engineering-4395021/airflow/dags/basic_etl_dag.py
+[2026-06-09T10:22:12.852+0000] {logging_mixin.py:150} INFO - [2026-06-09T10:22:12.852+0000] {dag.py:2742} INFO - Sync 1 DAGs
+[2026-06-09T10:22:12.865+0000] {logging_mixin.py:150} INFO - [2026-06-09T10:22:12.865+0000] {dag.py:3504} INFO - Setting next_dagrun for dp_ETL_dag to None, run_after=None
+[2026-06-09T10:22:12.881+0000] {processor.py:179} INFO - Processing /workspaces/hands-on-introduction-data-engineering-4395021/airflow/dags/basic_etl_dag.py took 0.414 seconds
+[2026-06-09T10:22:56.912+0000] {processor.py:157} INFO - Started process (PID=80790) to work on /workspaces/hands-on-introduction-data-engineering-4395021/airflow/dags/basic_etl_dag.py
+[2026-06-09T10:22:56.913+0000] {processor.py:826} INFO - Processing file /workspaces/hands-on-introduction-data-engineering-4395021/airflow/dags/basic_etl_dag.py for tasks to queue
+[2026-06-09T10:22:56.914+0000] {logging_mixin.py:150} INFO - [2026-06-09T10:22:56.913+0000] {dagbag.py:541} INFO - Filling up the DagBag from /workspaces/hands-on-introduction-data-engineering-4395021/airflow/dags/basic_etl_dag.py
+[2026-06-09T10:22:57.327+0000] {processor.py:836} INFO - DAG(s) dict_keys(['dp_ETL_dag']) retrieved from /workspaces/hands-on-introduction-data-engineering-4395021/airflow/dags/basic_etl_dag.py
+[2026-06-09T10:22:57.336+0000] {logging_mixin.py:150} INFO - [2026-06-09T10:22:57.335+0000] {dag.py:2742} INFO - Sync 1 DAGs
+[2026-06-09T10:22:57.350+0000] {logging_mixin.py:150} INFO - [2026-06-09T10:22:57.349+0000] {dag.py:3504} INFO - Setting next_dagrun for dp_ETL_dag to None, run_after=None
+[2026-06-09T10:22:57.379+0000] {processor.py:179} INFO - Processing /workspaces/hands-on-introduction-data-engineering-4395021/airflow/dags/basic_etl_dag.py took 0.470 seconds
+[2026-06-09T10:23:37.168+0000] {processor.py:157} INFO - Started process (PID=81069) to work on /workspaces/hands-on-introduction-data-engineering-4395021/airflow/dags/basic_etl_dag.py
+[2026-06-09T10:23:37.169+0000] {processor.py:826} INFO - Processing file /workspaces/hands-on-introduction-data-engineering-4395021/airflow/dags/basic_etl_dag.py for tasks to queue
+[2026-06-09T10:23:37.169+0000] {logging_mixin.py:150} INFO - [2026-06-09T10:23:37.169+0000] {dagbag.py:541} INFO - Filling up the DagBag from /workspaces/hands-on-introduction-data-engineering-4395021/airflow/dags/basic_etl_dag.py
+[2026-06-09T10:23:37.543+0000] {processor.py:836} INFO - DAG(s) dict_keys(['dp_ETL_dag']) retrieved from /workspaces/hands-on-introduction-data-engineering-4395021/airflow/dags/basic_etl_dag.py
+[2026-06-09T10:23:37.550+0000] {logging_mixin.py:150} INFO - [2026-06-09T10:23:37.550+0000] {dag.py:2742} INFO - Sync 1 DAGs
+[2026-06-09T10:23:37.563+0000] {logging_mixin.py:150} INFO - [2026-06-09T10:23:37.562+0000] {dag.py:3504} INFO - Setting next_dagrun for dp_ETL_dag to None, run_after=None
+[2026-06-09T10:23:37.577+0000] {processor.py:179} INFO - Processing /workspaces/hands-on-introduction-data-engineering-4395021/airflow/dags/basic_etl_dag.py took 0.411 seconds
+[2026-06-09T10:24:19.167+0000] {processor.py:157} INFO - Started process (PID=81340) to work on /workspaces/hands-on-introduction-data-engineering-4395021/airflow/dags/basic_etl_dag.py
+[2026-06-09T10:24:19.168+0000] {processor.py:826} INFO - Processing file /workspaces/hands-on-introduction-data-engineering-4395021/airflow/dags/basic_etl_dag.py for tasks to queue
+[2026-06-09T10:24:19.168+0000] {logging_mixin.py:150} INFO - [2026-06-09T10:24:19.168+0000] {dagbag.py:541} INFO - Filling up the DagBag from /workspaces/hands-on-introduction-data-engineering-4395021/airflow/dags/basic_etl_dag.py
+[2026-06-09T10:24:19.543+0000] {processor.py:836} INFO - DAG(s) dict_keys(['dp_ETL_dag']) retrieved from /workspaces/hands-on-introduction-data-engineering-4395021/airflow/dags/basic_etl_dag.py
+[2026-06-09T10:24:19.552+0000] {logging_mixin.py:150} INFO - [2026-06-09T10:24:19.552+0000] {dag.py:2742} INFO - Sync 1 DAGs
+[2026-06-09T10:24:19.565+0000] {logging_mixin.py:150} INFO - [2026-06-09T10:24:19.565+0000] {dag.py:3504} INFO - Setting next_dagrun for dp_ETL_dag to None, run_after=None
+[2026-06-09T10:24:19.580+0000] {processor.py:179} INFO - Processing /workspaces/hands-on-introduction-data-engineering-4395021/airflow/dags/basic_etl_dag.py took 0.416 seconds
+[2026-06-09T10:25:04.264+0000] {processor.py:157} INFO - Started process (PID=81643) to work on /workspaces/hands-on-introduction-data-engineering-4395021/airflow/dags/basic_etl_dag.py
+[2026-06-09T10:25:04.266+0000] {processor.py:826} INFO - Processing file /workspaces/hands-on-introduction-data-engineering-4395021/airflow/dags/basic_etl_dag.py for tasks to queue
+[2026-06-09T10:25:04.267+0000] {logging_mixin.py:150} INFO - [2026-06-09T10:25:04.266+0000] {dagbag.py:541} INFO - Filling up the DagBag from /workspaces/hands-on-introduction-data-engineering-4395021/airflow/dags/basic_etl_dag.py
+[2026-06-09T10:25:04.653+0000] {processor.py:836} INFO - DAG(s) dict_keys(['dp_ETL_dag']) retrieved from /workspaces/hands-on-introduction-data-engineering-4395021/airflow/dags/basic_etl_dag.py
+[2026-06-09T10:25:04.666+0000] {logging_mixin.py:150} INFO - [2026-06-09T10:25:04.666+0000] {dag.py:2742} INFO - Sync 1 DAGs
+[2026-06-09T10:25:04.687+0000] {logging_mixin.py:150} INFO - [2026-06-09T10:25:04.686+0000] {dag.py:3504} INFO - Setting next_dagrun for dp_ETL_dag to None, run_after=None
+[2026-06-09T10:25:04.725+0000] {processor.py:179} INFO - Processing /workspaces/hands-on-introduction-data-engineering-4395021/airflow/dags/basic_etl_dag.py took 0.464 seconds
+[2026-06-09T10:25:47.319+0000] {processor.py:157} INFO - Started process (PID=81926) to work on /workspaces/hands-on-introduction-data-engineering-4395021/airflow/dags/basic_etl_dag.py
+[2026-06-09T10:25:47.320+0000] {processor.py:826} INFO - Processing file /workspaces/hands-on-introduction-data-engineering-4395021/airflow/dags/basic_etl_dag.py for tasks to queue
+[2026-06-09T10:25:47.320+0000] {logging_mixin.py:150} INFO - [2026-06-09T10:25:47.320+0000] {dagbag.py:541} INFO - Filling up the DagBag from /workspaces/hands-on-introduction-data-engineering-4395021/airflow/dags/basic_etl_dag.py
+[2026-06-09T10:25:47.688+0000] {processor.py:836} INFO - DAG(s) dict_keys(['dp_ETL_dag']) retrieved from /workspaces/hands-on-introduction-data-engineering-4395021/airflow/dags/basic_etl_dag.py
+[2026-06-09T10:25:47.696+0000] {logging_mixin.py:150} INFO - [2026-06-09T10:25:47.696+0000] {dag.py:2742} INFO - Sync 1 DAGs
+[2026-06-09T10:25:47.715+0000] {logging_mixin.py:150} INFO - [2026-06-09T10:25:47.715+0000] {dag.py:3504} INFO - Setting next_dagrun for dp_ETL_dag to None, run_after=None
+[2026-06-09T10:25:47.732+0000] {processor.py:179} INFO - Processing /workspaces/hands-on-introduction-data-engineering-4395021/airflow/dags/basic_etl_dag.py took 0.416 seconds
+[2026-06-09T10:26:29.215+0000] {processor.py:157} INFO - Started process (PID=82212) to work on /workspaces/hands-on-introduction-data-engineering-4395021/airflow/dags/basic_etl_dag.py
+[2026-06-09T10:26:29.216+0000] {processor.py:826} INFO - Processing file /workspaces/hands-on-introduction-data-engineering-4395021/airflow/dags/basic_etl_dag.py for tasks to queue
+[2026-06-09T10:26:29.217+0000] {logging_mixin.py:150} INFO - [2026-06-09T10:26:29.217+0000] {dagbag.py:541} INFO - Filling up the DagBag from /workspaces/hands-on-introduction-data-engineering-4395021/airflow/dags/basic_etl_dag.py
+[2026-06-09T10:26:29.583+0000] {processor.py:836} INFO - DAG(s) dict_keys(['dp_ETL_dag']) retrieved from /workspaces/hands-on-introduction-data-engineering-4395021/airflow/dags/basic_etl_dag.py
+[2026-06-09T10:26:29.592+0000] {logging_mixin.py:150} INFO - [2026-06-09T10:26:29.592+0000] {dag.py:2742} INFO - Sync 1 DAGs
+[2026-06-09T10:26:29.609+0000] {logging_mixin.py:150} INFO - [2026-06-09T10:26:29.609+0000] {dag.py:3504} INFO - Setting next_dagrun for dp_ETL_dag to None, run_after=None
+[2026-06-09T10:26:29.626+0000] {processor.py:179} INFO - Processing /workspaces/hands-on-introduction-data-engineering-4395021/airflow/dags/basic_etl_dag.py took 0.414 seconds
+[2026-06-09T10:27:11.930+0000] {processor.py:157} INFO - Started process (PID=82497) to work on /workspaces/hands-on-introduction-data-engineering-4395021/airflow/dags/basic_etl_dag.py
+[2026-06-09T10:27:11.931+0000] {processor.py:826} INFO - Processing file /workspaces/hands-on-introduction-data-engineering-4395021/airflow/dags/basic_etl_dag.py for tasks to queue
+[2026-06-09T10:27:11.931+0000] {logging_mixin.py:150} INFO - [2026-06-09T10:27:11.931+0000] {dagbag.py:541} INFO - Filling up the DagBag from /workspaces/hands-on-introduction-data-engineering-4395021/airflow/dags/basic_etl_dag.py
+[2026-06-09T10:27:12.318+0000] {processor.py:836} INFO - DAG(s) dict_keys(['dp_ETL_dag']) retrieved from /workspaces/hands-on-introduction-data-engineering-4395021/airflow/dags/basic_etl_dag.py
+[2026-06-09T10:27:12.330+0000] {logging_mixin.py:150} INFO - [2026-06-09T10:27:12.330+0000] {dag.py:2742} INFO - Sync 1 DAGs
+[2026-06-09T10:27:12.347+0000] {logging_mixin.py:150} INFO - [2026-06-09T10:27:12.346+0000] {dag.py:3504} INFO - Setting next_dagrun for dp_ETL_dag to None, run_after=None
+[2026-06-09T10:27:12.361+0000] {processor.py:179} INFO - Processing /workspaces/hands-on-introduction-data-engineering-4395021/airflow/dags/basic_etl_dag.py took 0.434 seconds
+[2026-06-09T10:27:56.849+0000] {processor.py:157} INFO - Started process (PID=82794) to work on /workspaces/hands-on-introduction-data-engineering-4395021/airflow/dags/basic_etl_dag.py
+[2026-06-09T10:27:56.850+0000] {processor.py:826} INFO - Processing file /workspaces/hands-on-introduction-data-engineering-4395021/airflow/dags/basic_etl_dag.py for tasks to queue
+[2026-06-09T10:27:56.851+0000] {logging_mixin.py:150} INFO - [2026-06-09T10:27:56.850+0000] {dagbag.py:541} INFO - Filling up the DagBag from /workspaces/hands-on-introduction-data-engineering-4395021/airflow/dags/basic_etl_dag.py
+[2026-06-09T10:27:57.208+0000] {processor.py:836} INFO - DAG(s) dict_keys(['dp_ETL_dag']) retrieved from /workspaces/hands-on-introduction-data-engineering-4395021/airflow/dags/basic_etl_dag.py
+[2026-06-09T10:27:57.219+0000] {logging_mixin.py:150} INFO - [2026-06-09T10:27:57.219+0000] {dag.py:2742} INFO - Sync 1 DAGs
+[2026-06-09T10:27:57.231+0000] {logging_mixin.py:150} INFO - [2026-06-09T10:27:57.231+0000] {dag.py:3504} INFO - Setting next_dagrun for dp_ETL_dag to None, run_after=None
+[2026-06-09T10:27:57.247+0000] {processor.py:179} INFO - Processing /workspaces/hands-on-introduction-data-engineering-4395021/airflow/dags/basic_etl_dag.py took 0.400 seconds
+[2026-06-09T10:28:39.849+0000] {processor.py:157} INFO - Started process (PID=83080) to work on /workspaces/hands-on-introduction-data-engineering-4395021/airflow/dags/basic_etl_dag.py
+[2026-06-09T10:28:39.850+0000] {processor.py:826} INFO - Processing file /workspaces/hands-on-introduction-data-engineering-4395021/airflow/dags/basic_etl_dag.py for tasks to queue
+[2026-06-09T10:28:39.851+0000] {logging_mixin.py:150} INFO - [2026-06-09T10:28:39.851+0000] {dagbag.py:541} INFO - Filling up the DagBag from /workspaces/hands-on-introduction-data-engineering-4395021/airflow/dags/basic_etl_dag.py
+[2026-06-09T10:28:40.267+0000] {processor.py:836} INFO - DAG(s) dict_keys(['dp_ETL_dag']) retrieved from /workspaces/hands-on-introduction-data-engineering-4395021/airflow/dags/basic_etl_dag.py
+[2026-06-09T10:28:40.275+0000] {logging_mixin.py:150} INFO - [2026-06-09T10:28:40.275+0000] {dag.py:2742} INFO - Sync 1 DAGs
+[2026-06-09T10:28:40.288+0000] {logging_mixin.py:150} INFO - [2026-06-09T10:28:40.288+0000] {dag.py:3504} INFO - Setting next_dagrun for dp_ETL_dag to None, run_after=None
+[2026-06-09T10:28:40.307+0000] {processor.py:179} INFO - Processing /workspaces/hands-on-introduction-data-engineering-4395021/airflow/dags/basic_etl_dag.py took 0.460 seconds
+[2026-06-09T10:29:21.408+0000] {processor.py:157} INFO - Started process (PID=83356) to work on /workspaces/hands-on-introduction-data-engineering-4395021/airflow/dags/basic_etl_dag.py
+[2026-06-09T10:29:21.409+0000] {processor.py:826} INFO - Processing file /workspaces/hands-on-introduction-data-engineering-4395021/airflow/dags/basic_etl_dag.py for tasks to queue
+[2026-06-09T10:29:21.409+0000] {logging_mixin.py:150} INFO - [2026-06-09T10:29:21.409+0000] {dagbag.py:541} INFO - Filling up the DagBag from /workspaces/hands-on-introduction-data-engineering-4395021/airflow/dags/basic_etl_dag.py
+[2026-06-09T10:29:21.853+0000] {processor.py:836} INFO - DAG(s) dict_keys(['dp_ETL_dag']) retrieved from /workspaces/hands-on-introduction-data-engineering-4395021/airflow/dags/basic_etl_dag.py
+[2026-06-09T10:29:21.863+0000] {logging_mixin.py:150} INFO - [2026-06-09T10:29:21.863+0000] {dag.py:2742} INFO - Sync 1 DAGs
+[2026-06-09T10:29:21.876+0000] {logging_mixin.py:150} INFO - [2026-06-09T10:29:21.876+0000] {dag.py:3504} INFO - Setting next_dagrun for dp_ETL_dag to None, run_after=None
+[2026-06-09T10:29:21.890+0000] {processor.py:179} INFO - Processing /workspaces/hands-on-introduction-data-engineering-4395021/airflow/dags/basic_etl_dag.py took 0.486 seconds
+[2026-06-09T10:30:08.459+0000] {processor.py:157} INFO - Started process (PID=83662) to work on /workspaces/hands-on-introduction-data-engineering-4395021/airflow/dags/basic_etl_dag.py
+[2026-06-09T10:30:08.459+0000] {processor.py:826} INFO - Processing file /workspaces/hands-on-introduction-data-engineering-4395021/airflow/dags/basic_etl_dag.py for tasks to queue
+[2026-06-09T10:30:08.460+0000] {logging_mixin.py:150} INFO - [2026-06-09T10:30:08.460+0000] {dagbag.py:541} INFO - Filling up the DagBag from /workspaces/hands-on-introduction-data-engineering-4395021/airflow/dags/basic_etl_dag.py
+[2026-06-09T10:30:08.892+0000] {processor.py:836} INFO - DAG(s) dict_keys(['dp_ETL_dag']) retrieved from /workspaces/hands-on-introduction-data-engineering-4395021/airflow/dags/basic_etl_dag.py
+[2026-06-09T10:30:08.907+0000] {logging_mixin.py:150} INFO - [2026-06-09T10:30:08.906+0000] {dag.py:2742} INFO - Sync 1 DAGs
+[2026-06-09T10:30:08.928+0000] {logging_mixin.py:150} INFO - [2026-06-09T10:30:08.927+0000] {dag.py:3504} INFO - Setting next_dagrun for dp_ETL_dag to None, run_after=None
+[2026-06-09T10:30:08.943+0000] {processor.py:179} INFO - Processing /workspaces/hands-on-introduction-data-engineering-4395021/airflow/dags/basic_etl_dag.py took 0.487 seconds
+[2026-06-09T10:30:55.452+0000] {processor.py:157} INFO - Started process (PID=83979) to work on /workspaces/hands-on-introduction-data-engineering-4395021/airflow/dags/basic_etl_dag.py
+[2026-06-09T10:30:55.453+0000] {processor.py:826} INFO - Processing file /workspaces/hands-on-introduction-data-engineering-4395021/airflow/dags/basic_etl_dag.py for tasks to queue
+[2026-06-09T10:30:55.453+0000] {logging_mixin.py:150} INFO - [2026-06-09T10:30:55.453+0000] {dagbag.py:541} INFO - Filling up the DagBag from /workspaces/hands-on-introduction-data-engineering-4395021/airflow/dags/basic_etl_dag.py
+[2026-06-09T10:30:55.821+0000] {processor.py:836} INFO - DAG(s) dict_keys(['dp_ETL_dag']) retrieved from /workspaces/hands-on-introduction-data-engineering-4395021/airflow/dags/basic_etl_dag.py
+[2026-06-09T10:30:55.830+0000] {logging_mixin.py:150} INFO - [2026-06-09T10:30:55.830+0000] {dag.py:2742} INFO - Sync 1 DAGs
+[2026-06-09T10:30:55.844+0000] {logging_mixin.py:150} INFO - [2026-06-09T10:30:55.844+0000] {dag.py:3504} INFO - Setting next_dagrun for dp_ETL_dag to None, run_after=None
+[2026-06-09T10:30:55.859+0000] {processor.py:179} INFO - Processing /workspaces/hands-on-introduction-data-engineering-4395021/airflow/dags/basic_etl_dag.py took 0.410 seconds
+[2026-06-09T10:31:38.859+0000] {processor.py:157} INFO - Started process (PID=84268) to work on /workspaces/hands-on-introduction-data-engineering-4395021/airflow/dags/basic_etl_dag.py
+[2026-06-09T10:31:38.860+0000] {processor.py:826} INFO - Processing file /workspaces/hands-on-introduction-data-engineering-4395021/airflow/dags/basic_etl_dag.py for tasks to queue
+[2026-06-09T10:31:38.861+0000] {logging_mixin.py:150} INFO - [2026-06-09T10:31:38.860+0000] {dagbag.py:541} INFO - Filling up the DagBag from /workspaces/hands-on-introduction-data-engineering-4395021/airflow/dags/basic_etl_dag.py
+[2026-06-09T10:31:39.252+0000] {processor.py:836} INFO - DAG(s) dict_keys(['dp_ETL_dag']) retrieved from /workspaces/hands-on-introduction-data-engineering-4395021/airflow/dags/basic_etl_dag.py
+[2026-06-09T10:31:39.264+0000] {logging_mixin.py:150} INFO - [2026-06-09T10:31:39.264+0000] {dag.py:2742} INFO - Sync 1 DAGs
+[2026-06-09T10:31:39.283+0000] {logging_mixin.py:150} INFO - [2026-06-09T10:31:39.283+0000] {dag.py:3504} INFO - Setting next_dagrun for dp_ETL_dag to None, run_after=None
+[2026-06-09T10:31:39.300+0000] {processor.py:179} INFO - Processing /workspaces/hands-on-introduction-data-engineering-4395021/airflow/dags/basic_etl_dag.py took 0.443 seconds
+[2026-06-09T10:32:20.199+0000] {processor.py:157} INFO - Started process (PID=84543) to work on /workspaces/hands-on-introduction-data-engineering-4395021/airflow/dags/basic_etl_dag.py
+[2026-06-09T10:32:20.200+0000] {processor.py:826} INFO - Processing file /workspaces/hands-on-introduction-data-engineering-4395021/airflow/dags/basic_etl_dag.py for tasks to queue
+[2026-06-09T10:32:20.201+0000] {logging_mixin.py:150} INFO - [2026-06-09T10:32:20.200+0000] {dagbag.py:541} INFO - Filling up the DagBag from /workspaces/hands-on-introduction-data-engineering-4395021/airflow/dags/basic_etl_dag.py
+[2026-06-09T10:32:20.615+0000] {processor.py:836} INFO - DAG(s) dict_keys(['dp_ETL_dag']) retrieved from /workspaces/hands-on-introduction-data-engineering-4395021/airflow/dags/basic_etl_dag.py
+[2026-06-09T10:32:20.624+0000] {logging_mixin.py:150} INFO - [2026-06-09T10:32:20.624+0000] {dag.py:2742} INFO - Sync 1 DAGs
+[2026-06-09T10:32:20.637+0000] {logging_mixin.py:150} INFO - [2026-06-09T10:32:20.637+0000] {dag.py:3504} INFO - Setting next_dagrun for dp_ETL_dag to None, run_after=None
+[2026-06-09T10:32:20.652+0000] {processor.py:179} INFO - Processing /workspaces/hands-on-introduction-data-engineering-4395021/airflow/dags/basic_etl_dag.py took 0.456 seconds
+[2026-06-09T10:33:02.161+0000] {processor.py:157} INFO - Started process (PID=84827) to work on /workspaces/hands-on-introduction-data-engineering-4395021/airflow/dags/basic_etl_dag.py
+[2026-06-09T10:33:02.162+0000] {processor.py:826} INFO - Processing file /workspaces/hands-on-introduction-data-engineering-4395021/airflow/dags/basic_etl_dag.py for tasks to queue
+[2026-06-09T10:33:02.163+0000] {logging_mixin.py:150} INFO - [2026-06-09T10:33:02.162+0000] {dagbag.py:541} INFO - Filling up the DagBag from /workspaces/hands-on-introduction-data-engineering-4395021/airflow/dags/basic_etl_dag.py
+[2026-06-09T10:33:02.568+0000] {processor.py:836} INFO - DAG(s) dict_keys(['dp_ETL_dag']) retrieved from /workspaces/hands-on-introduction-data-engineering-4395021/airflow/dags/basic_etl_dag.py
+[2026-06-09T10:33:02.577+0000] {logging_mixin.py:150} INFO - [2026-06-09T10:33:02.577+0000] {dag.py:2742} INFO - Sync 1 DAGs
+[2026-06-09T10:33:02.591+0000] {logging_mixin.py:150} INFO - [2026-06-09T10:33:02.591+0000] {dag.py:3504} INFO - Setting next_dagrun for dp_ETL_dag to None, run_after=None
+[2026-06-09T10:33:02.608+0000] {processor.py:179} INFO - Processing /workspaces/hands-on-introduction-data-engineering-4395021/airflow/dags/basic_etl_dag.py took 0.449 seconds
+[2026-06-09T10:33:48.230+0000] {processor.py:157} INFO - Started process (PID=85131) to work on /workspaces/hands-on-introduction-data-engineering-4395021/airflow/dags/basic_etl_dag.py
+[2026-06-09T10:33:48.231+0000] {processor.py:826} INFO - Processing file /workspaces/hands-on-introduction-data-engineering-4395021/airflow/dags/basic_etl_dag.py for tasks to queue
+[2026-06-09T10:33:48.232+0000] {logging_mixin.py:150} INFO - [2026-06-09T10:33:48.231+0000] {dagbag.py:541} INFO - Filling up the DagBag from /workspaces/hands-on-introduction-data-engineering-4395021/airflow/dags/basic_etl_dag.py
+[2026-06-09T10:33:48.590+0000] {processor.py:836} INFO - DAG(s) dict_keys(['dp_ETL_dag']) retrieved from /workspaces/hands-on-introduction-data-engineering-4395021/airflow/dags/basic_etl_dag.py
+[2026-06-09T10:33:48.600+0000] {logging_mixin.py:150} INFO - [2026-06-09T10:33:48.599+0000] {dag.py:2742} INFO - Sync 1 DAGs
+[2026-06-09T10:33:48.618+0000] {logging_mixin.py:150} INFO - [2026-06-09T10:33:48.618+0000] {dag.py:3504} INFO - Setting next_dagrun for dp_ETL_dag to None, run_after=None
+[2026-06-09T10:33:48.632+0000] {processor.py:179} INFO - Processing /workspaces/hands-on-introduction-data-engineering-4395021/airflow/dags/basic_etl_dag.py took 0.404 seconds
+[2026-06-09T10:34:32.341+0000] {processor.py:157} INFO - Started process (PID=85428) to work on /workspaces/hands-on-introduction-data-engineering-4395021/airflow/dags/basic_etl_dag.py
+[2026-06-09T10:34:32.342+0000] {processor.py:826} INFO - Processing file /workspaces/hands-on-introduction-data-engineering-4395021/airflow/dags/basic_etl_dag.py for tasks to queue
+[2026-06-09T10:34:32.343+0000] {logging_mixin.py:150} INFO - [2026-06-09T10:34:32.342+0000] {dagbag.py:541} INFO - Filling up the DagBag from /workspaces/hands-on-introduction-data-engineering-4395021/airflow/dags/basic_etl_dag.py
+[2026-06-09T10:34:32.710+0000] {processor.py:836} INFO - DAG(s) dict_keys(['dp_ETL_dag']) retrieved from /workspaces/hands-on-introduction-data-engineering-4395021/airflow/dags/basic_etl_dag.py
+[2026-06-09T10:34:32.720+0000] {logging_mixin.py:150} INFO - [2026-06-09T10:34:32.720+0000] {dag.py:2742} INFO - Sync 1 DAGs
+[2026-06-09T10:34:32.732+0000] {logging_mixin.py:150} INFO - [2026-06-09T10:34:32.732+0000] {dag.py:3504} INFO - Setting next_dagrun for dp_ETL_dag to None, run_after=None
+[2026-06-09T10:34:32.747+0000] {processor.py:179} INFO - Processing /workspaces/hands-on-introduction-data-engineering-4395021/airflow/dags/basic_etl_dag.py took 0.408 seconds
+[2026-06-09T10:35:17.858+0000] {processor.py:157} INFO - Started process (PID=85779) to work on /workspaces/hands-on-introduction-data-engineering-4395021/airflow/dags/basic_etl_dag.py
+[2026-06-09T10:35:17.859+0000] {processor.py:826} INFO - Processing file /workspaces/hands-on-introduction-data-engineering-4395021/airflow/dags/basic_etl_dag.py for tasks to queue
+[2026-06-09T10:35:17.860+0000] {logging_mixin.py:150} INFO - [2026-06-09T10:35:17.860+0000] {dagbag.py:541} INFO - Filling up the DagBag from /workspaces/hands-on-introduction-data-engineering-4395021/airflow/dags/basic_etl_dag.py
+[2026-06-09T10:35:18.243+0000] {processor.py:836} INFO - DAG(s) dict_keys(['dp_ETL_dag']) retrieved from /workspaces/hands-on-introduction-data-engineering-4395021/airflow/dags/basic_etl_dag.py
+[2026-06-09T10:35:18.251+0000] {logging_mixin.py:150} INFO - [2026-06-09T10:35:18.251+0000] {dag.py:2742} INFO - Sync 1 DAGs
+[2026-06-09T10:35:18.264+0000] {logging_mixin.py:150} INFO - [2026-06-09T10:35:18.264+0000] {dag.py:3504} INFO - Setting next_dagrun for dp_ETL_dag to None, run_after=None
+[2026-06-09T10:35:18.281+0000] {processor.py:179} INFO - Processing /workspaces/hands-on-introduction-data-engineering-4395021/airflow/dags/basic_etl_dag.py took 0.426 seconds
+[2026-06-09T10:35:59.111+0000] {processor.py:157} INFO - Started process (PID=86169) to work on /workspaces/hands-on-introduction-data-engineering-4395021/airflow/dags/basic_etl_dag.py
+[2026-06-09T10:35:59.114+0000] {processor.py:826} INFO - Processing file /workspaces/hands-on-introduction-data-engineering-4395021/airflow/dags/basic_etl_dag.py for tasks to queue
+[2026-06-09T10:35:59.115+0000] {logging_mixin.py:150} INFO - [2026-06-09T10:35:59.115+0000] {dagbag.py:541} INFO - Filling up the DagBag from /workspaces/hands-on-introduction-data-engineering-4395021/airflow/dags/basic_etl_dag.py
+[2026-06-09T10:35:59.474+0000] {processor.py:836} INFO - DAG(s) dict_keys(['dp_ETL_dag']) retrieved from /workspaces/hands-on-introduction-data-engineering-4395021/airflow/dags/basic_etl_dag.py
+[2026-06-09T10:35:59.482+0000] {logging_mixin.py:150} INFO - [2026-06-09T10:35:59.482+0000] {dag.py:2742} INFO - Sync 1 DAGs
+[2026-06-09T10:35:59.494+0000] {logging_mixin.py:150} INFO - [2026-06-09T10:35:59.494+0000] {dag.py:3504} INFO - Setting next_dagrun for dp_ETL_dag to None, run_after=None
+[2026-06-09T10:35:59.512+0000] {processor.py:179} INFO - Processing /workspaces/hands-on-introduction-data-engineering-4395021/airflow/dags/basic_etl_dag.py took 0.404 seconds
+[2026-06-09T10:36:39.429+0000] {processor.py:157} INFO - Started process (PID=86443) to work on /workspaces/hands-on-introduction-data-engineering-4395021/airflow/dags/basic_etl_dag.py
+[2026-06-09T10:36:39.430+0000] {processor.py:826} INFO - Processing file /workspaces/hands-on-introduction-data-engineering-4395021/airflow/dags/basic_etl_dag.py for tasks to queue
+[2026-06-09T10:36:39.431+0000] {logging_mixin.py:150} INFO - [2026-06-09T10:36:39.430+0000] {dagbag.py:541} INFO - Filling up the DagBag from /workspaces/hands-on-introduction-data-engineering-4395021/airflow/dags/basic_etl_dag.py
+[2026-06-09T10:36:39.820+0000] {processor.py:836} INFO - DAG(s) dict_keys(['dp_ETL_dag']) retrieved from /workspaces/hands-on-introduction-data-engineering-4395021/airflow/dags/basic_etl_dag.py
+[2026-06-09T10:36:39.841+0000] {logging_mixin.py:150} INFO - [2026-06-09T10:36:39.840+0000] {dag.py:2742} INFO - Sync 1 DAGs
+[2026-06-09T10:36:39.864+0000] {logging_mixin.py:150} INFO - [2026-06-09T10:36:39.863+0000] {dag.py:3504} INFO - Setting next_dagrun for dp_ETL_dag to None, run_after=None
+[2026-06-09T10:36:39.877+0000] {processor.py:179} INFO - Processing /workspaces/hands-on-introduction-data-engineering-4395021/airflow/dags/basic_etl_dag.py took 0.451 seconds

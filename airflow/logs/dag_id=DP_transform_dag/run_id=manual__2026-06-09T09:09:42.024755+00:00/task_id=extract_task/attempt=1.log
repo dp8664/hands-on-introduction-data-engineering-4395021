@@ -1,0 +1,32 @@
+[2026-06-09T09:09:46.436+0000] {taskinstance.py:1103} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: DP_transform_dag.extract_task manual__2026-06-09T09:09:42.024755+00:00 [queued]>
+[2026-06-09T09:09:46.441+0000] {taskinstance.py:1103} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: DP_transform_dag.extract_task manual__2026-06-09T09:09:42.024755+00:00 [queued]>
+[2026-06-09T09:09:46.441+0000] {taskinstance.py:1308} INFO - Starting attempt 1 of 1
+[2026-06-09T09:09:46.452+0000] {taskinstance.py:1327} INFO - Executing <Task(PythonOperator): extract_task> on 2026-06-09 09:09:42.024755+00:00
+[2026-06-09T09:09:46.456+0000] {standard_task_runner.py:57} INFO - Started process 47799 to run task
+[2026-06-09T09:09:46.459+0000] {standard_task_runner.py:84} INFO - Running: ['airflow', 'tasks', 'run', 'DP_transform_dag', 'extract_task', 'manual__2026-06-09T09:09:42.024755+00:00', '--job-id', '11', '--raw', '--subdir', 'DAGS_FOLDER/transform_dag_dp.py', '--cfg-path', '/tmp/tmpalh5hfbj']
+[2026-06-09T09:09:46.459+0000] {standard_task_runner.py:85} INFO - Job 11: Subtask extract_task
+[2026-06-09T09:09:46.491+0000] {task_command.py:410} INFO - Running <TaskInstance: DP_transform_dag.extract_task manual__2026-06-09T09:09:42.024755+00:00 [running]> on host codespaces-2541d6
+[2026-06-09T09:09:46.539+0000] {taskinstance.py:1545} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='airflow' AIRFLOW_CTX_DAG_ID='DP_transform_dag' AIRFLOW_CTX_TASK_ID='extract_task' AIRFLOW_CTX_EXECUTION_DATE='2026-06-09T09:09:42.024755+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='manual__2026-06-09T09:09:42.024755+00:00'
+[2026-06-09T09:09:46.540+0000] {taskinstance.py:1824} ERROR - Task failed with exception
+Traceback (most recent call last):
+  File "/home/vscode/.local/lib/python3.10/site-packages/airflow/operators/python.py", line 181, in execute
+    return_value = self.execute_callable()
+  File "/home/vscode/.local/lib/python3.10/site-packages/airflow/operators/python.py", line 198, in execute_callable
+    return self.python_callable(*self.op_args, **self.op_kwargs)
+  File "/workspaces/hands-on-introduction-data-engineering-4395021/airflow/dags/transform_dag_dp.py", line 16, in transform_data
+    df = pd.read_csv("/workspaces/hands-on-introduction-data-engineering-4395021/lab/orchestrated/top-level-domain-names.csv")
+  File "/home/vscode/.local/lib/python3.10/site-packages/pandas/io/parsers/readers.py", line 1026, in read_csv
+    return _read(filepath_or_buffer, kwds)
+  File "/home/vscode/.local/lib/python3.10/site-packages/pandas/io/parsers/readers.py", line 620, in _read
+    parser = TextFileReader(filepath_or_buffer, **kwds)
+  File "/home/vscode/.local/lib/python3.10/site-packages/pandas/io/parsers/readers.py", line 1620, in __init__
+    self._engine = self._make_engine(f, self.engine)
+  File "/home/vscode/.local/lib/python3.10/site-packages/pandas/io/parsers/readers.py", line 1880, in _make_engine
+    self.handles = get_handle(
+  File "/home/vscode/.local/lib/python3.10/site-packages/pandas/io/common.py", line 873, in get_handle
+    handle = open(
+FileNotFoundError: [Errno 2] No such file or directory: '/workspaces/hands-on-introduction-data-engineering-4395021/lab/orchestrated/top-level-domain-names.csv'
+[2026-06-09T09:09:46.554+0000] {taskinstance.py:1345} INFO - Marking task as FAILED. dag_id=DP_transform_dag, task_id=extract_task, execution_date=20260609T090942, start_date=20260609T090946, end_date=20260609T090946
+[2026-06-09T09:09:46.563+0000] {standard_task_runner.py:104} ERROR - Failed to execute job 11 for task extract_task ([Errno 2] No such file or directory: '/workspaces/hands-on-introduction-data-engineering-4395021/lab/orchestrated/top-level-domain-names.csv'; 47799)
+[2026-06-09T09:09:46.591+0000] {local_task_job_runner.py:225} INFO - Task exited with return code 1
+[2026-06-09T09:09:46.602+0000] {taskinstance.py:2653} INFO - 0 downstream tasks scheduled from follow-on schedule check

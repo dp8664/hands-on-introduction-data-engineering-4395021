@@ -1,0 +1,425 @@
+2026-06-09 07:36:42,225 INFO - Starting the scheduler
+2026-06-09 07:36:42,226 INFO - Processing each file at most -1 times
+2026-06-09 07:36:42,232 INFO - Launched DagFileProcessorManager with pid: 4774
+2026-06-09 07:36:42,238 INFO - Resetting orphaned tasks for active dag runs
+2026-06-09 07:36:42,255 INFO - Configured default timezone Timezone('UTC')
+2026-06-09 07:36:48,361 WARNING - The Authorization header is missing: Accept: text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7
+Host: localhost:8793
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 Edg/148.0.0.0
+Accept-Encoding: gzip, deflate, br, zstd
+Accept-Language: en-US,en;q=0.9
+Cache-Control: max-age=0
+Referer: https://verbose-halibut-69rxvq7xrgr4f599x.github.dev/
+X-Request-Id: 721b91593bfe9579e68a560cabcd0456
+X-Real-Ip: 188.90.242.193
+X-Forwarded-Port: 443
+X-Forwarded-Scheme: https
+X-Original-Uri: /
+X-Scheme: https
+Sec-Fetch-Site: same-site
+Sec-Fetch-Mode: navigate
+Sec-Fetch-Dest: document
+Sec-Ch-Ua: "Chromium";v="148", "Microsoft Edge";v="148", "Not/A)Brand";v="99"
+Sec-Ch-Ua-Mobile: ?0
+Sec-Ch-Ua-Platform: "Windows"
+Priority: u=0, i
+X-Forwarded-Proto: https
+X-Forwarded-Host: verbose-halibut-69rxvq7xrgr4f599x-8793.app.github.dev
+X-Forwarded-For: 188.90.242.193
+Proxy-Connection: Keep-Alive
+
+.
+2026-06-09 07:36:48,363 WARNING - Unknown error
+Traceback (most recent call last):
+  File "/home/vscode/.local/lib/python3.10/site-packages/airflow/utils/serve_logs.py", line 61, in validate_pre_signed_url
+    abort(403)
+  File "/home/vscode/.local/lib/python3.10/site-packages/flask/helpers.py", line 310, in abort
+    current_app.aborter(code, *args, **kwargs)
+  File "/home/vscode/.local/lib/python3.10/site-packages/werkzeug/exceptions.py", line 864, in __call__
+    raise self.mapping[code](*args, **kwargs)
+werkzeug.exceptions.Forbidden: 403 Forbidden: You don't have the permission to access the requested resource. It is either read-protected or not readable by the server.
+2026-06-09 07:36:48,636 WARNING - The Authorization header is missing: Accept: image/avif,image/webp,image/apng,image/svg+xml,image/*,*/*;q=0.8
+Host: localhost:8793
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 Edg/148.0.0.0
+Accept-Encoding: gzip, deflate, br, zstd
+Accept-Language: en-US,en;q=0.9
+Referer: https://verbose-halibut-69rxvq7xrgr4f599x-8793.app.github.dev/
+X-Request-Id: a6ae892d12835a8500650314b624ce78
+X-Real-Ip: 188.90.242.193
+X-Forwarded-Port: 443
+X-Forwarded-Scheme: https
+X-Original-Uri: /favicon.ico
+X-Scheme: https
+Sec-Ch-Ua-Platform: "Windows"
+Sec-Ch-Ua: "Chromium";v="148", "Microsoft Edge";v="148", "Not/A)Brand";v="99"
+Sec-Ch-Ua-Mobile: ?0
+Sec-Fetch-Site: same-origin
+Sec-Fetch-Mode: no-cors
+Sec-Fetch-Dest: image
+Priority: u=1, i
+X-Forwarded-Proto: https
+X-Forwarded-Host: verbose-halibut-69rxvq7xrgr4f599x-8793.app.github.dev
+X-Forwarded-For: 188.90.242.193
+Proxy-Connection: Keep-Alive
+
+.
+2026-06-09 07:36:48,639 WARNING - Unknown error
+Traceback (most recent call last):
+  File "/home/vscode/.local/lib/python3.10/site-packages/airflow/utils/serve_logs.py", line 61, in validate_pre_signed_url
+    abort(403)
+  File "/home/vscode/.local/lib/python3.10/site-packages/flask/helpers.py", line 310, in abort
+    current_app.aborter(code, *args, **kwargs)
+  File "/home/vscode/.local/lib/python3.10/site-packages/werkzeug/exceptions.py", line 864, in __call__
+    raise self.mapping[code](*args, **kwargs)
+werkzeug.exceptions.Forbidden: 403 Forbidden: You don't have the permission to access the requested resource. It is either read-protected or not readable by the server.
+2026-06-09 07:39:06,611 INFO - Exiting gracefully upon receiving signal 15
+2026-06-09 07:39:07,613 INFO - Sending Signals.SIGTERM to group 4774. PIDs of all processes in the group: [4774]
+2026-06-09 07:39:07,613 INFO - Sending the signal Signals.SIGTERM to group 4774
+2026-06-09 07:39:07,988 INFO - Process psutil.Process(pid=4774, status='terminated', exitcode=0, started='07:36:41') (4774) terminated with exit code 0
+2026-06-09 07:39:07,994 INFO - Sending Signals.SIGTERM to group 4774. PIDs of all processes in the group: []
+2026-06-09 07:39:07,994 INFO - Sending the signal Signals.SIGTERM to group 4774
+2026-06-09 07:39:07,995 INFO - Sending the signal Signals.SIGTERM to process 4774 as process group is missing.
+2026-06-09 07:39:07,995 INFO - Exited execute loop
+2026-06-09 07:41:19,725 INFO - Starting the scheduler
+2026-06-09 07:41:19,726 INFO - Processing each file at most -1 times
+2026-06-09 07:41:19,731 INFO - Launched DagFileProcessorManager with pid: 6827
+2026-06-09 07:41:19,736 INFO - Resetting orphaned tasks for active dag runs
+2026-06-09 07:41:19,741 INFO - Configured default timezone Timezone('UTC')
+2026-06-09 07:41:26,360 WARNING - The Authorization header is missing: Accept: text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7
+Host: localhost:8793
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 Edg/148.0.0.0
+Accept-Encoding: gzip, deflate, br, zstd
+Accept-Language: en-US,en;q=0.9
+Referer: https://verbose-halibut-69rxvq7xrgr4f599x.github.dev/
+X-Request-Id: d10310a181b4e020e418a3f67b745973
+X-Real-Ip: 188.90.242.193
+X-Forwarded-Port: 443
+X-Forwarded-Scheme: https
+X-Original-Uri: /
+X-Scheme: https
+Sec-Ch-Ua: "Chromium";v="148", "Microsoft Edge";v="148", "Not/A)Brand";v="99"
+Sec-Ch-Ua-Mobile: ?0
+Sec-Ch-Ua-Platform: "Windows"
+Sec-Fetch-Site: same-site
+Sec-Fetch-Mode: navigate
+Sec-Fetch-User: ?1
+Sec-Fetch-Dest: document
+Priority: u=0, i
+X-Forwarded-Proto: https
+X-Forwarded-Host: verbose-halibut-69rxvq7xrgr4f599x-8793.app.github.dev
+X-Forwarded-For: 188.90.242.193
+Proxy-Connection: Keep-Alive
+
+.
+2026-06-09 07:41:26,362 WARNING - Unknown error
+Traceback (most recent call last):
+  File "/home/vscode/.local/lib/python3.10/site-packages/airflow/utils/serve_logs.py", line 61, in validate_pre_signed_url
+    abort(403)
+  File "/home/vscode/.local/lib/python3.10/site-packages/flask/helpers.py", line 310, in abort
+    current_app.aborter(code, *args, **kwargs)
+  File "/home/vscode/.local/lib/python3.10/site-packages/werkzeug/exceptions.py", line 864, in __call__
+    raise self.mapping[code](*args, **kwargs)
+werkzeug.exceptions.Forbidden: 403 Forbidden: You don't have the permission to access the requested resource. It is either read-protected or not readable by the server.
+2026-06-09 07:41:26,538 WARNING - The Authorization header is missing: Accept: image/avif,image/webp,image/apng,image/svg+xml,image/*,*/*;q=0.8
+Host: localhost:8793
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 Edg/148.0.0.0
+Accept-Encoding: gzip, deflate, br, zstd
+Accept-Language: en-US,en;q=0.9
+Referer: https://verbose-halibut-69rxvq7xrgr4f599x-8793.app.github.dev/
+X-Request-Id: fa7d54a85bd35eef42daf5805d13aa5e
+X-Real-Ip: 188.90.242.193
+X-Forwarded-Port: 443
+X-Forwarded-Scheme: https
+X-Original-Uri: /favicon.ico
+X-Scheme: https
+Sec-Ch-Ua-Platform: "Windows"
+Sec-Ch-Ua: "Chromium";v="148", "Microsoft Edge";v="148", "Not/A)Brand";v="99"
+Sec-Ch-Ua-Mobile: ?0
+Sec-Fetch-Site: same-origin
+Sec-Fetch-Mode: no-cors
+Sec-Fetch-Dest: image
+Priority: u=1, i
+X-Forwarded-Proto: https
+X-Forwarded-Host: verbose-halibut-69rxvq7xrgr4f599x-8793.app.github.dev
+X-Forwarded-For: 188.90.242.193
+Proxy-Connection: Keep-Alive
+
+.
+2026-06-09 07:41:26,540 WARNING - Unknown error
+Traceback (most recent call last):
+  File "/home/vscode/.local/lib/python3.10/site-packages/airflow/utils/serve_logs.py", line 61, in validate_pre_signed_url
+    abort(403)
+  File "/home/vscode/.local/lib/python3.10/site-packages/flask/helpers.py", line 310, in abort
+    current_app.aborter(code, *args, **kwargs)
+  File "/home/vscode/.local/lib/python3.10/site-packages/werkzeug/exceptions.py", line 864, in __call__
+    raise self.mapping[code](*args, **kwargs)
+werkzeug.exceptions.Forbidden: 403 Forbidden: You don't have the permission to access the requested resource. It is either read-protected or not readable by the server.
+2026-06-09 07:46:19,932 INFO - Resetting orphaned tasks for active dag runs
+2026-06-09 07:51:20,191 INFO - Resetting orphaned tasks for active dag runs
+2026-06-09 07:53:52,781 INFO - 1 tasks up for execution:
+	<TaskInstance: single_task_bash_example.say_hello manual__2026-06-09T07:53:51.787885+00:00 [scheduled]>
+2026-06-09 07:53:52,782 INFO - DAG single_task_bash_example has 0/16 running and queued tasks
+2026-06-09 07:53:52,782 INFO - Setting the following tasks to queued state:
+	<TaskInstance: single_task_bash_example.say_hello manual__2026-06-09T07:53:51.787885+00:00 [scheduled]>
+2026-06-09 07:53:52,784 INFO - Sending TaskInstanceKey(dag_id='single_task_bash_example', task_id='say_hello', run_id='manual__2026-06-09T07:53:51.787885+00:00', try_number=1, map_index=-1) to executor with priority 1 and queue default
+2026-06-09 07:53:52,784 INFO - Adding to queue: ['airflow', 'tasks', 'run', 'single_task_bash_example', 'say_hello', 'manual__2026-06-09T07:53:51.787885+00:00', '--local', '--subdir', 'DAGS_FOLDER/Dag_single_task.py']
+2026-06-09 07:53:52,787 INFO - Executing command: ['airflow', 'tasks', 'run', 'single_task_bash_example', 'say_hello', 'manual__2026-06-09T07:53:51.787885+00:00', '--local', '--subdir', 'DAGS_FOLDER/Dag_single_task.py']
+2026-06-09 07:53:54,556 INFO - Received executor event with state success for task instance TaskInstanceKey(dag_id='single_task_bash_example', task_id='say_hello', run_id='manual__2026-06-09T07:53:51.787885+00:00', try_number=1, map_index=-1)
+2026-06-09 07:53:54,563 INFO - TaskInstance Finished: dag_id=single_task_bash_example, task_id=say_hello, run_id=manual__2026-06-09T07:53:51.787885+00:00, map_index=-1, run_start_date=2026-06-09 07:53:54.032062+00:00, run_end_date=2026-06-09 07:53:54.152028+00:00, run_duration=0.119966, state=success, executor_state=success, try_number=1, max_tries=0, job_id=3, pool=default_pool, queue=default, priority_weight=1, operator=BashOperator, queued_dttm=2026-06-09 07:53:52.782825+00:00, queued_by_job_id=2, pid=12174
+2026-06-09 07:53:54,696 INFO - Marking run <DagRun single_task_bash_example @ 2026-06-09 07:53:51.787885+00:00: manual__2026-06-09T07:53:51.787885+00:00, state:running, queued_at: 2026-06-09 07:53:51.798063+00:00. externally triggered: True> successful
+2026-06-09 07:53:54,696 INFO - DagRun Finished: dag_id=single_task_bash_example, execution_date=2026-06-09 07:53:51.787885+00:00, run_id=manual__2026-06-09T07:53:51.787885+00:00, run_start_date=2026-06-09 07:53:52.751079+00:00, run_end_date=2026-06-09 07:53:54.696919+00:00, run_duration=1.94584, state=success, external_trigger=True, run_type=manual, data_interval_start=2026-06-09 07:53:51.787885+00:00, data_interval_end=2026-06-09 07:53:51.787885+00:00, dag_hash=c22daab9a006d9250d70aede255434d7
+2026-06-09 07:56:20,354 INFO - Resetting orphaned tasks for active dag runs
+2026-06-09 08:01:20,611 INFO - Resetting orphaned tasks for active dag runs
+2026-06-09 08:01:49,421 INFO - 1 tasks up for execution:
+	<TaskInstance: two_task_bash.say_hello manual__2026-06-09T08:01:48.188899+00:00 [scheduled]>
+2026-06-09 08:01:49,421 INFO - DAG two_task_bash has 0/16 running and queued tasks
+2026-06-09 08:01:49,422 INFO - Setting the following tasks to queued state:
+	<TaskInstance: two_task_bash.say_hello manual__2026-06-09T08:01:48.188899+00:00 [scheduled]>
+2026-06-09 08:01:49,425 INFO - Sending TaskInstanceKey(dag_id='two_task_bash', task_id='say_hello', run_id='manual__2026-06-09T08:01:48.188899+00:00', try_number=1, map_index=-1) to executor with priority 2 and queue default
+2026-06-09 08:01:49,425 INFO - Adding to queue: ['airflow', 'tasks', 'run', 'two_task_bash', 'say_hello', 'manual__2026-06-09T08:01:48.188899+00:00', '--local', '--subdir', 'DAGS_FOLDER/Dag_two_task.py']
+2026-06-09 08:01:49,433 INFO - Executing command: ['airflow', 'tasks', 'run', 'two_task_bash', 'say_hello', 'manual__2026-06-09T08:01:48.188899+00:00', '--local', '--subdir', 'DAGS_FOLDER/Dag_two_task.py']
+2026-06-09 08:01:51,295 INFO - Received executor event with state success for task instance TaskInstanceKey(dag_id='two_task_bash', task_id='say_hello', run_id='manual__2026-06-09T08:01:48.188899+00:00', try_number=1, map_index=-1)
+2026-06-09 08:01:51,299 INFO - TaskInstance Finished: dag_id=two_task_bash, task_id=say_hello, run_id=manual__2026-06-09T08:01:48.188899+00:00, map_index=-1, run_start_date=2026-06-09 08:01:50.760992+00:00, run_end_date=2026-06-09 08:01:50.921792+00:00, run_duration=0.1608, state=success, executor_state=success, try_number=1, max_tries=0, job_id=4, pool=default_pool, queue=default, priority_weight=2, operator=BashOperator, queued_dttm=2026-06-09 08:01:49.422724+00:00, queued_by_job_id=2, pid=15651
+2026-06-09 08:01:51,447 INFO - 1 tasks up for execution:
+	<TaskInstance: two_task_bash.say_hello_2 manual__2026-06-09T08:01:48.188899+00:00 [scheduled]>
+2026-06-09 08:01:51,447 INFO - DAG two_task_bash has 0/16 running and queued tasks
+2026-06-09 08:01:51,447 INFO - Setting the following tasks to queued state:
+	<TaskInstance: two_task_bash.say_hello_2 manual__2026-06-09T08:01:48.188899+00:00 [scheduled]>
+2026-06-09 08:01:51,449 INFO - Sending TaskInstanceKey(dag_id='two_task_bash', task_id='say_hello_2', run_id='manual__2026-06-09T08:01:48.188899+00:00', try_number=1, map_index=-1) to executor with priority 1 and queue default
+2026-06-09 08:01:51,449 INFO - Adding to queue: ['airflow', 'tasks', 'run', 'two_task_bash', 'say_hello_2', 'manual__2026-06-09T08:01:48.188899+00:00', '--local', '--subdir', 'DAGS_FOLDER/Dag_two_task.py']
+2026-06-09 08:01:51,452 INFO - Executing command: ['airflow', 'tasks', 'run', 'two_task_bash', 'say_hello_2', 'manual__2026-06-09T08:01:48.188899+00:00', '--local', '--subdir', 'DAGS_FOLDER/Dag_two_task.py']
+2026-06-09 08:01:53,200 INFO - Received executor event with state success for task instance TaskInstanceKey(dag_id='two_task_bash', task_id='say_hello_2', run_id='manual__2026-06-09T08:01:48.188899+00:00', try_number=1, map_index=-1)
+2026-06-09 08:01:53,204 INFO - TaskInstance Finished: dag_id=two_task_bash, task_id=say_hello_2, run_id=manual__2026-06-09T08:01:48.188899+00:00, map_index=-1, run_start_date=2026-06-09 08:01:52.681223+00:00, run_end_date=2026-06-09 08:01:52.788601+00:00, run_duration=0.107378, state=failed, executor_state=success, try_number=1, max_tries=0, job_id=5, pool=default_pool, queue=default, priority_weight=1, operator=BashOperator, queued_dttm=2026-06-09 08:01:51.448367+00:00, queued_by_job_id=2, pid=15669
+2026-06-09 08:01:53,336 ERROR - Marking run <DagRun two_task_bash @ 2026-06-09 08:01:48.188899+00:00: manual__2026-06-09T08:01:48.188899+00:00, state:running, queued_at: 2026-06-09 08:01:48.197442+00:00. externally triggered: True> failed
+2026-06-09 08:01:53,336 INFO - DagRun Finished: dag_id=two_task_bash, execution_date=2026-06-09 08:01:48.188899+00:00, run_id=manual__2026-06-09T08:01:48.188899+00:00, run_start_date=2026-06-09 08:01:49.397065+00:00, run_end_date=2026-06-09 08:01:53.336920+00:00, run_duration=3.939855, state=failed, external_trigger=True, run_type=manual, data_interval_start=2026-06-09 08:01:48.188899+00:00, data_interval_end=2026-06-09 08:01:48.188899+00:00, dag_hash=6668fbf445d09c9a0ed400b2b49da733
+2026-06-09 08:04:18,108 INFO - 1 tasks up for execution:
+	<TaskInstance: two_task_bash.say_hello manual__2026-06-09T08:04:17.095835+00:00 [scheduled]>
+2026-06-09 08:04:18,109 INFO - DAG two_task_bash has 0/16 running and queued tasks
+2026-06-09 08:04:18,109 INFO - Setting the following tasks to queued state:
+	<TaskInstance: two_task_bash.say_hello manual__2026-06-09T08:04:17.095835+00:00 [scheduled]>
+2026-06-09 08:04:18,110 INFO - Sending TaskInstanceKey(dag_id='two_task_bash', task_id='say_hello', run_id='manual__2026-06-09T08:04:17.095835+00:00', try_number=1, map_index=-1) to executor with priority 2 and queue default
+2026-06-09 08:04:18,110 INFO - Adding to queue: ['airflow', 'tasks', 'run', 'two_task_bash', 'say_hello', 'manual__2026-06-09T08:04:17.095835+00:00', '--local', '--subdir', 'DAGS_FOLDER/Dag_two_task.py']
+2026-06-09 08:04:18,114 INFO - Executing command: ['airflow', 'tasks', 'run', 'two_task_bash', 'say_hello', 'manual__2026-06-09T08:04:17.095835+00:00', '--local', '--subdir', 'DAGS_FOLDER/Dag_two_task.py']
+2026-06-09 08:04:19,882 INFO - Received executor event with state success for task instance TaskInstanceKey(dag_id='two_task_bash', task_id='say_hello', run_id='manual__2026-06-09T08:04:17.095835+00:00', try_number=1, map_index=-1)
+2026-06-09 08:04:19,885 INFO - TaskInstance Finished: dag_id=two_task_bash, task_id=say_hello, run_id=manual__2026-06-09T08:04:17.095835+00:00, map_index=-1, run_start_date=2026-06-09 08:04:19.347481+00:00, run_end_date=2026-06-09 08:04:19.514194+00:00, run_duration=0.166713, state=success, executor_state=success, try_number=1, max_tries=0, job_id=6, pool=default_pool, queue=default, priority_weight=2, operator=BashOperator, queued_dttm=2026-06-09 08:04:18.109684+00:00, queued_by_job_id=2, pid=16843
+2026-06-09 08:04:20,054 INFO - 1 tasks up for execution:
+	<TaskInstance: two_task_bash.say_hello_2 manual__2026-06-09T08:04:17.095835+00:00 [scheduled]>
+2026-06-09 08:04:20,054 INFO - DAG two_task_bash has 0/16 running and queued tasks
+2026-06-09 08:04:20,055 INFO - Setting the following tasks to queued state:
+	<TaskInstance: two_task_bash.say_hello_2 manual__2026-06-09T08:04:17.095835+00:00 [scheduled]>
+2026-06-09 08:04:20,057 INFO - Sending TaskInstanceKey(dag_id='two_task_bash', task_id='say_hello_2', run_id='manual__2026-06-09T08:04:17.095835+00:00', try_number=1, map_index=-1) to executor with priority 1 and queue default
+2026-06-09 08:04:20,057 INFO - Adding to queue: ['airflow', 'tasks', 'run', 'two_task_bash', 'say_hello_2', 'manual__2026-06-09T08:04:17.095835+00:00', '--local', '--subdir', 'DAGS_FOLDER/Dag_two_task.py']
+2026-06-09 08:04:20,061 INFO - Executing command: ['airflow', 'tasks', 'run', 'two_task_bash', 'say_hello_2', 'manual__2026-06-09T08:04:17.095835+00:00', '--local', '--subdir', 'DAGS_FOLDER/Dag_two_task.py']
+2026-06-09 08:04:21,850 INFO - Received executor event with state success for task instance TaskInstanceKey(dag_id='two_task_bash', task_id='say_hello_2', run_id='manual__2026-06-09T08:04:17.095835+00:00', try_number=1, map_index=-1)
+2026-06-09 08:04:21,853 INFO - TaskInstance Finished: dag_id=two_task_bash, task_id=say_hello_2, run_id=manual__2026-06-09T08:04:17.095835+00:00, map_index=-1, run_start_date=2026-06-09 08:04:21.299564+00:00, run_end_date=2026-06-09 08:04:21.403950+00:00, run_duration=0.104386, state=failed, executor_state=success, try_number=1, max_tries=0, job_id=7, pool=default_pool, queue=default, priority_weight=1, operator=BashOperator, queued_dttm=2026-06-09 08:04:20.055757+00:00, queued_by_job_id=2, pid=16855
+2026-06-09 08:04:21,998 ERROR - Marking run <DagRun two_task_bash @ 2026-06-09 08:04:17.095835+00:00: manual__2026-06-09T08:04:17.095835+00:00, state:running, queued_at: 2026-06-09 08:04:17.102987+00:00. externally triggered: True> failed
+2026-06-09 08:04:21,999 INFO - DagRun Finished: dag_id=two_task_bash, execution_date=2026-06-09 08:04:17.095835+00:00, run_id=manual__2026-06-09T08:04:17.095835+00:00, run_start_date=2026-06-09 08:04:18.089522+00:00, run_end_date=2026-06-09 08:04:21.999088+00:00, run_duration=3.909566, state=failed, external_trigger=True, run_type=manual, data_interval_start=2026-06-09 08:04:17.095835+00:00, data_interval_end=2026-06-09 08:04:17.095835+00:00, dag_hash=6c93fbffec920bfa06ade011c96094c6
+2026-06-09 08:06:20,767 INFO - Resetting orphaned tasks for active dag runs
+2026-06-09 08:06:22,934 INFO - 1 tasks up for execution:
+	<TaskInstance: two_task_bash.say_hello manual__2026-06-09T08:06:21.845061+00:00 [scheduled]>
+2026-06-09 08:06:22,934 INFO - DAG two_task_bash has 0/16 running and queued tasks
+2026-06-09 08:06:22,935 INFO - Setting the following tasks to queued state:
+	<TaskInstance: two_task_bash.say_hello manual__2026-06-09T08:06:21.845061+00:00 [scheduled]>
+2026-06-09 08:06:22,936 INFO - Sending TaskInstanceKey(dag_id='two_task_bash', task_id='say_hello', run_id='manual__2026-06-09T08:06:21.845061+00:00', try_number=1, map_index=-1) to executor with priority 2 and queue default
+2026-06-09 08:06:22,936 INFO - Adding to queue: ['airflow', 'tasks', 'run', 'two_task_bash', 'say_hello', 'manual__2026-06-09T08:06:21.845061+00:00', '--local', '--subdir', 'DAGS_FOLDER/Dag_two_task.py']
+2026-06-09 08:06:22,939 INFO - Executing command: ['airflow', 'tasks', 'run', 'two_task_bash', 'say_hello', 'manual__2026-06-09T08:06:21.845061+00:00', '--local', '--subdir', 'DAGS_FOLDER/Dag_two_task.py']
+2026-06-09 08:06:24,776 INFO - Received executor event with state success for task instance TaskInstanceKey(dag_id='two_task_bash', task_id='say_hello', run_id='manual__2026-06-09T08:06:21.845061+00:00', try_number=1, map_index=-1)
+2026-06-09 08:06:24,779 INFO - TaskInstance Finished: dag_id=two_task_bash, task_id=say_hello, run_id=manual__2026-06-09T08:06:21.845061+00:00, map_index=-1, run_start_date=2026-06-09 08:06:24.284098+00:00, run_end_date=2026-06-09 08:06:24.403774+00:00, run_duration=0.119676, state=success, executor_state=success, try_number=1, max_tries=0, job_id=8, pool=default_pool, queue=default, priority_weight=2, operator=BashOperator, queued_dttm=2026-06-09 08:06:22.935378+00:00, queued_by_job_id=2, pid=17964
+2026-06-09 08:06:24,924 INFO - 1 tasks up for execution:
+	<TaskInstance: two_task_bash.say_hello_2 manual__2026-06-09T08:06:21.845061+00:00 [scheduled]>
+2026-06-09 08:06:24,924 INFO - DAG two_task_bash has 0/16 running and queued tasks
+2026-06-09 08:06:24,925 INFO - Setting the following tasks to queued state:
+	<TaskInstance: two_task_bash.say_hello_2 manual__2026-06-09T08:06:21.845061+00:00 [scheduled]>
+2026-06-09 08:06:24,926 INFO - Sending TaskInstanceKey(dag_id='two_task_bash', task_id='say_hello_2', run_id='manual__2026-06-09T08:06:21.845061+00:00', try_number=1, map_index=-1) to executor with priority 1 and queue default
+2026-06-09 08:06:24,926 INFO - Adding to queue: ['airflow', 'tasks', 'run', 'two_task_bash', 'say_hello_2', 'manual__2026-06-09T08:06:21.845061+00:00', '--local', '--subdir', 'DAGS_FOLDER/Dag_two_task.py']
+2026-06-09 08:06:24,930 INFO - Executing command: ['airflow', 'tasks', 'run', 'two_task_bash', 'say_hello_2', 'manual__2026-06-09T08:06:21.845061+00:00', '--local', '--subdir', 'DAGS_FOLDER/Dag_two_task.py']
+2026-06-09 08:06:31,787 INFO - Received executor event with state success for task instance TaskInstanceKey(dag_id='two_task_bash', task_id='say_hello_2', run_id='manual__2026-06-09T08:06:21.845061+00:00', try_number=1, map_index=-1)
+2026-06-09 08:06:31,790 INFO - TaskInstance Finished: dag_id=two_task_bash, task_id=say_hello_2, run_id=manual__2026-06-09T08:06:21.845061+00:00, map_index=-1, run_start_date=2026-06-09 08:06:26.274501+00:00, run_end_date=2026-06-09 08:06:31.398659+00:00, run_duration=5.124158, state=success, executor_state=success, try_number=1, max_tries=0, job_id=9, pool=default_pool, queue=default, priority_weight=1, operator=BashOperator, queued_dttm=2026-06-09 08:06:24.925481+00:00, queued_by_job_id=2, pid=17982
+2026-06-09 08:06:31,944 INFO - Marking run <DagRun two_task_bash @ 2026-06-09 08:06:21.845061+00:00: manual__2026-06-09T08:06:21.845061+00:00, state:running, queued_at: 2026-06-09 08:06:21.862377+00:00. externally triggered: True> successful
+2026-06-09 08:06:31,945 INFO - DagRun Finished: dag_id=two_task_bash, execution_date=2026-06-09 08:06:21.845061+00:00, run_id=manual__2026-06-09T08:06:21.845061+00:00, run_start_date=2026-06-09 08:06:22.914655+00:00, run_end_date=2026-06-09 08:06:31.945242+00:00, run_duration=9.030587, state=success, external_trigger=True, run_type=manual, data_interval_start=2026-06-09 08:06:21.845061+00:00, data_interval_end=2026-06-09 08:06:21.845061+00:00, dag_hash=de8ef0761b02516454c132d22e0ba358
+2026-06-09 08:11:20,928 INFO - Resetting orphaned tasks for active dag runs
+2026-06-09 08:16:21,113 INFO - Resetting orphaned tasks for active dag runs
+2026-06-09 08:21:21,278 INFO - Resetting orphaned tasks for active dag runs
+2026-06-09 08:26:21,436 INFO - Resetting orphaned tasks for active dag runs
+2026-06-09 08:26:24,679 WARNING - The Authorization header is missing: Connection: close
+User-Agent: Mozilla/5.0 (compatible; Nmap Scripting Engine; https://nmap.org/book/nse.html)
+Host: localhost:8793
+
+.
+2026-06-09 08:26:24,681 WARNING - Unknown error
+Traceback (most recent call last):
+  File "/home/vscode/.local/lib/python3.10/site-packages/airflow/utils/serve_logs.py", line 61, in validate_pre_signed_url
+    abort(403)
+  File "/home/vscode/.local/lib/python3.10/site-packages/flask/helpers.py", line 310, in abort
+    current_app.aborter(code, *args, **kwargs)
+  File "/home/vscode/.local/lib/python3.10/site-packages/werkzeug/exceptions.py", line 864, in __call__
+    raise self.mapping[code](*args, **kwargs)
+werkzeug.exceptions.Forbidden: 403 Forbidden: You don't have the permission to access the requested resource. It is either read-protected or not readable by the server.
+2026-06-09 08:26:31,996 WARNING - The Authorization header is missing: Connection: close
+User-Agent: Mozilla/5.0 (compatible; Nmap Scripting Engine; https://nmap.org/book/nse.html)
+Host: localhost:8793
+
+.
+2026-06-09 08:26:31,997 WARNING - Unknown error
+Traceback (most recent call last):
+  File "/home/vscode/.local/lib/python3.10/site-packages/airflow/utils/serve_logs.py", line 61, in validate_pre_signed_url
+    abort(403)
+  File "/home/vscode/.local/lib/python3.10/site-packages/flask/helpers.py", line 310, in abort
+    current_app.aborter(code, *args, **kwargs)
+  File "/home/vscode/.local/lib/python3.10/site-packages/werkzeug/exceptions.py", line 864, in __call__
+    raise self.mapping[code](*args, **kwargs)
+werkzeug.exceptions.Forbidden: 403 Forbidden: You don't have the permission to access the requested resource. It is either read-protected or not readable by the server.
+2026-06-09 08:31:21,696 INFO - Resetting orphaned tasks for active dag runs
+2026-06-09 08:33:41,193 INFO - 1 tasks up for execution:
+	<TaskInstance: extract_dag.extract_task manual__2026-06-09T08:33:40.408658+00:00 [scheduled]>
+2026-06-09 08:33:41,193 INFO - DAG extract_dag has 0/16 running and queued tasks
+2026-06-09 08:33:41,193 INFO - Setting the following tasks to queued state:
+	<TaskInstance: extract_dag.extract_task manual__2026-06-09T08:33:40.408658+00:00 [scheduled]>
+2026-06-09 08:33:41,194 INFO - Sending TaskInstanceKey(dag_id='extract_dag', task_id='extract_task', run_id='manual__2026-06-09T08:33:40.408658+00:00', try_number=1, map_index=-1) to executor with priority 1 and queue default
+2026-06-09 08:33:41,195 INFO - Adding to queue: ['airflow', 'tasks', 'run', 'extract_dag', 'extract_task', 'manual__2026-06-09T08:33:40.408658+00:00', '--local', '--subdir', 'DAGS_FOLDER/extract_dag.py']
+2026-06-09 08:33:41,202 INFO - Executing command: ['airflow', 'tasks', 'run', 'extract_dag', 'extract_task', 'manual__2026-06-09T08:33:40.408658+00:00', '--local', '--subdir', 'DAGS_FOLDER/extract_dag.py']
+2026-06-09 08:33:43,391 INFO - Received executor event with state success for task instance TaskInstanceKey(dag_id='extract_dag', task_id='extract_task', run_id='manual__2026-06-09T08:33:40.408658+00:00', try_number=1, map_index=-1)
+2026-06-09 08:33:43,394 INFO - TaskInstance Finished: dag_id=extract_dag, task_id=extract_task, run_id=manual__2026-06-09T08:33:40.408658+00:00, map_index=-1, run_start_date=2026-06-09 08:33:42.725056+00:00, run_end_date=2026-06-09 08:33:43.009082+00:00, run_duration=0.284026, state=success, executor_state=success, try_number=1, max_tries=0, job_id=10, pool=default_pool, queue=default, priority_weight=1, operator=BashOperator, queued_dttm=2026-06-09 08:33:41.194041+00:00, queued_by_job_id=2, pid=29978
+2026-06-09 08:33:43,536 INFO - Marking run <DagRun extract_dag @ 2026-06-09 08:33:40.408658+00:00: manual__2026-06-09T08:33:40.408658+00:00, state:running, queued_at: 2026-06-09 08:33:40.421621+00:00. externally triggered: True> successful
+2026-06-09 08:33:43,536 INFO - DagRun Finished: dag_id=extract_dag, execution_date=2026-06-09 08:33:40.408658+00:00, run_id=manual__2026-06-09T08:33:40.408658+00:00, run_start_date=2026-06-09 08:33:41.175808+00:00, run_end_date=2026-06-09 08:33:43.536569+00:00, run_duration=2.360761, state=success, external_trigger=True, run_type=manual, data_interval_start=2026-06-09 08:33:40.408658+00:00, data_interval_end=2026-06-09 08:33:40.408658+00:00, dag_hash=49affa32c541e275e4a89559f5826644
+2026-06-09 08:36:21,860 INFO - Resetting orphaned tasks for active dag runs
+2026-06-09 08:41:22,033 INFO - Resetting orphaned tasks for active dag runs
+2026-06-09 08:46:22,191 INFO - Resetting orphaned tasks for active dag runs
+2026-06-09 08:51:22,357 INFO - Resetting orphaned tasks for active dag runs
+2026-06-09 08:56:22,535 INFO - Resetting orphaned tasks for active dag runs
+2026-06-09 09:01:22,788 INFO - Resetting orphaned tasks for active dag runs
+2026-06-09 09:06:22,954 INFO - Resetting orphaned tasks for active dag runs
+2026-06-09 09:09:43,847 INFO - 1 tasks up for execution:
+	<TaskInstance: DP_transform_dag.extract_task manual__2026-06-09T09:09:42.024755+00:00 [scheduled]>
+2026-06-09 09:09:43,847 INFO - DAG DP_transform_dag has 0/16 running and queued tasks
+2026-06-09 09:09:43,848 INFO - Setting the following tasks to queued state:
+	<TaskInstance: DP_transform_dag.extract_task manual__2026-06-09T09:09:42.024755+00:00 [scheduled]>
+2026-06-09 09:09:43,849 INFO - Sending TaskInstanceKey(dag_id='DP_transform_dag', task_id='extract_task', run_id='manual__2026-06-09T09:09:42.024755+00:00', try_number=1, map_index=-1) to executor with priority 1 and queue default
+2026-06-09 09:09:43,849 INFO - Adding to queue: ['airflow', 'tasks', 'run', 'DP_transform_dag', 'extract_task', 'manual__2026-06-09T09:09:42.024755+00:00', '--local', '--subdir', 'DAGS_FOLDER/transform_dag_dp.py']
+2026-06-09 09:09:43,852 INFO - Executing command: ['airflow', 'tasks', 'run', 'DP_transform_dag', 'extract_task', 'manual__2026-06-09T09:09:42.024755+00:00', '--local', '--subdir', 'DAGS_FOLDER/transform_dag_dp.py']
+2026-06-09 09:09:46,990 INFO - Received executor event with state success for task instance TaskInstanceKey(dag_id='DP_transform_dag', task_id='extract_task', run_id='manual__2026-06-09T09:09:42.024755+00:00', try_number=1, map_index=-1)
+2026-06-09 09:09:46,994 INFO - TaskInstance Finished: dag_id=DP_transform_dag, task_id=extract_task, run_id=manual__2026-06-09T09:09:42.024755+00:00, map_index=-1, run_start_date=2026-06-09 09:09:46.436696+00:00, run_end_date=2026-06-09 09:09:46.554326+00:00, run_duration=0.11763, state=failed, executor_state=success, try_number=1, max_tries=0, job_id=11, pool=default_pool, queue=default, priority_weight=1, operator=PythonOperator, queued_dttm=2026-06-09 09:09:43.848440+00:00, queued_by_job_id=2, pid=47799
+2026-06-09 09:09:47,138 ERROR - Marking run <DagRun DP_transform_dag @ 2026-06-09 09:09:42.024755+00:00: manual__2026-06-09T09:09:42.024755+00:00, state:running, queued_at: 2026-06-09 09:09:42.033907+00:00. externally triggered: True> failed
+2026-06-09 09:09:47,139 INFO - DagRun Finished: dag_id=DP_transform_dag, execution_date=2026-06-09 09:09:42.024755+00:00, run_id=manual__2026-06-09T09:09:42.024755+00:00, run_start_date=2026-06-09 09:09:43.830055+00:00, run_end_date=2026-06-09 09:09:47.139068+00:00, run_duration=3.309013, state=failed, external_trigger=True, run_type=manual, data_interval_start=2026-06-09 09:09:42.024755+00:00, data_interval_end=2026-06-09 09:09:42.024755+00:00, dag_hash=76c0c941da36d33c66c43a1696a88f0b
+2026-06-09 09:11:23,037 INFO - Resetting orphaned tasks for active dag runs
+2026-06-09 09:11:43,583 INFO - 1 tasks up for execution:
+	<TaskInstance: DP_transform_dag.extract_task manual__2026-06-09T09:11:42.156805+00:00 [scheduled]>
+2026-06-09 09:11:43,583 INFO - DAG DP_transform_dag has 0/16 running and queued tasks
+2026-06-09 09:11:43,583 INFO - Setting the following tasks to queued state:
+	<TaskInstance: DP_transform_dag.extract_task manual__2026-06-09T09:11:42.156805+00:00 [scheduled]>
+2026-06-09 09:11:43,584 INFO - Sending TaskInstanceKey(dag_id='DP_transform_dag', task_id='extract_task', run_id='manual__2026-06-09T09:11:42.156805+00:00', try_number=1, map_index=-1) to executor with priority 1 and queue default
+2026-06-09 09:11:43,584 INFO - Adding to queue: ['airflow', 'tasks', 'run', 'DP_transform_dag', 'extract_task', 'manual__2026-06-09T09:11:42.156805+00:00', '--local', '--subdir', 'DAGS_FOLDER/transform_dag_dp.py']
+2026-06-09 09:11:43,590 INFO - Executing command: ['airflow', 'tasks', 'run', 'DP_transform_dag', 'extract_task', 'manual__2026-06-09T09:11:42.156805+00:00', '--local', '--subdir', 'DAGS_FOLDER/transform_dag_dp.py']
+2026-06-09 09:11:46,633 INFO - Received executor event with state success for task instance TaskInstanceKey(dag_id='DP_transform_dag', task_id='extract_task', run_id='manual__2026-06-09T09:11:42.156805+00:00', try_number=1, map_index=-1)
+2026-06-09 09:11:46,637 INFO - TaskInstance Finished: dag_id=DP_transform_dag, task_id=extract_task, run_id=manual__2026-06-09T09:11:42.156805+00:00, map_index=-1, run_start_date=2026-06-09 09:11:46.059158+00:00, run_end_date=2026-06-09 09:11:46.166284+00:00, run_duration=0.107126, state=failed, executor_state=success, try_number=1, max_tries=0, job_id=12, pool=default_pool, queue=default, priority_weight=1, operator=PythonOperator, queued_dttm=2026-06-09 09:11:43.583831+00:00, queued_by_job_id=2, pid=48663
+2026-06-09 09:11:46,791 ERROR - Marking run <DagRun DP_transform_dag @ 2026-06-09 09:11:42.156805+00:00: manual__2026-06-09T09:11:42.156805+00:00, state:running, queued_at: 2026-06-09 09:11:42.162528+00:00. externally triggered: True> failed
+2026-06-09 09:11:46,792 INFO - DagRun Finished: dag_id=DP_transform_dag, execution_date=2026-06-09 09:11:42.156805+00:00, run_id=manual__2026-06-09T09:11:42.156805+00:00, run_start_date=2026-06-09 09:11:43.561384+00:00, run_end_date=2026-06-09 09:11:46.792004+00:00, run_duration=3.23062, state=failed, external_trigger=True, run_type=manual, data_interval_start=2026-06-09 09:11:42.156805+00:00, data_interval_end=2026-06-09 09:11:42.156805+00:00, dag_hash=76c0c941da36d33c66c43a1696a88f0b
+2026-06-09 09:13:23,691 INFO - 1 tasks up for execution:
+	<TaskInstance: DP_transform_dag.extract_task manual__2026-06-09T09:13:22.392072+00:00 [scheduled]>
+2026-06-09 09:13:23,692 INFO - DAG DP_transform_dag has 0/16 running and queued tasks
+2026-06-09 09:13:23,692 INFO - Setting the following tasks to queued state:
+	<TaskInstance: DP_transform_dag.extract_task manual__2026-06-09T09:13:22.392072+00:00 [scheduled]>
+2026-06-09 09:13:23,693 INFO - Sending TaskInstanceKey(dag_id='DP_transform_dag', task_id='extract_task', run_id='manual__2026-06-09T09:13:22.392072+00:00', try_number=1, map_index=-1) to executor with priority 1 and queue default
+2026-06-09 09:13:23,693 INFO - Adding to queue: ['airflow', 'tasks', 'run', 'DP_transform_dag', 'extract_task', 'manual__2026-06-09T09:13:22.392072+00:00', '--local', '--subdir', 'DAGS_FOLDER/transform_dag_dp.py']
+2026-06-09 09:13:23,698 INFO - Executing command: ['airflow', 'tasks', 'run', 'DP_transform_dag', 'extract_task', 'manual__2026-06-09T09:13:22.392072+00:00', '--local', '--subdir', 'DAGS_FOLDER/transform_dag_dp.py']
+2026-06-09 09:13:26,368 INFO - Received executor event with state success for task instance TaskInstanceKey(dag_id='DP_transform_dag', task_id='extract_task', run_id='manual__2026-06-09T09:13:22.392072+00:00', try_number=1, map_index=-1)
+2026-06-09 09:13:26,371 INFO - TaskInstance Finished: dag_id=DP_transform_dag, task_id=extract_task, run_id=manual__2026-06-09T09:13:22.392072+00:00, map_index=-1, run_start_date=2026-06-09 09:13:25.453356+00:00, run_end_date=2026-06-09 09:13:25.881624+00:00, run_duration=0.428268, state=failed, executor_state=success, try_number=1, max_tries=0, job_id=13, pool=default_pool, queue=default, priority_weight=1, operator=PythonOperator, queued_dttm=2026-06-09 09:13:23.692556+00:00, queued_by_job_id=2, pid=49392
+2026-06-09 09:13:26,516 ERROR - Marking run <DagRun DP_transform_dag @ 2026-06-09 09:13:22.392072+00:00: manual__2026-06-09T09:13:22.392072+00:00, state:running, queued_at: 2026-06-09 09:13:22.398557+00:00. externally triggered: True> failed
+2026-06-09 09:13:26,517 INFO - DagRun Finished: dag_id=DP_transform_dag, execution_date=2026-06-09 09:13:22.392072+00:00, run_id=manual__2026-06-09T09:13:22.392072+00:00, run_start_date=2026-06-09 09:13:23.671941+00:00, run_end_date=2026-06-09 09:13:26.517466+00:00, run_duration=2.845525, state=failed, external_trigger=True, run_type=manual, data_interval_start=2026-06-09 09:13:22.392072+00:00, data_interval_end=2026-06-09 09:13:22.392072+00:00, dag_hash=76c0c941da36d33c66c43a1696a88f0b
+2026-06-09 09:14:28,289 INFO - 1 tasks up for execution:
+	<TaskInstance: DP_transform_dag.extract_task manual__2026-06-09T09:14:27.156993+00:00 [scheduled]>
+2026-06-09 09:14:28,290 INFO - DAG DP_transform_dag has 0/16 running and queued tasks
+2026-06-09 09:14:28,290 INFO - Setting the following tasks to queued state:
+	<TaskInstance: DP_transform_dag.extract_task manual__2026-06-09T09:14:27.156993+00:00 [scheduled]>
+2026-06-09 09:14:28,291 INFO - Sending TaskInstanceKey(dag_id='DP_transform_dag', task_id='extract_task', run_id='manual__2026-06-09T09:14:27.156993+00:00', try_number=1, map_index=-1) to executor with priority 1 and queue default
+2026-06-09 09:14:28,291 INFO - Adding to queue: ['airflow', 'tasks', 'run', 'DP_transform_dag', 'extract_task', 'manual__2026-06-09T09:14:27.156993+00:00', '--local', '--subdir', 'DAGS_FOLDER/transform_dag_dp.py']
+2026-06-09 09:14:28,295 INFO - Executing command: ['airflow', 'tasks', 'run', 'DP_transform_dag', 'extract_task', 'manual__2026-06-09T09:14:27.156993+00:00', '--local', '--subdir', 'DAGS_FOLDER/transform_dag_dp.py']
+2026-06-09 09:14:30,874 INFO - Received executor event with state success for task instance TaskInstanceKey(dag_id='DP_transform_dag', task_id='extract_task', run_id='manual__2026-06-09T09:14:27.156993+00:00', try_number=1, map_index=-1)
+2026-06-09 09:14:30,877 INFO - TaskInstance Finished: dag_id=DP_transform_dag, task_id=extract_task, run_id=manual__2026-06-09T09:14:27.156993+00:00, map_index=-1, run_start_date=2026-06-09 09:14:30.183856+00:00, run_end_date=2026-06-09 09:14:30.370353+00:00, run_duration=0.186497, state=success, executor_state=success, try_number=1, max_tries=0, job_id=14, pool=default_pool, queue=default, priority_weight=1, operator=PythonOperator, queued_dttm=2026-06-09 09:14:28.290593+00:00, queued_by_job_id=2, pid=49860
+2026-06-09 09:14:31,023 INFO - Marking run <DagRun DP_transform_dag @ 2026-06-09 09:14:27.156993+00:00: manual__2026-06-09T09:14:27.156993+00:00, state:running, queued_at: 2026-06-09 09:14:27.162608+00:00. externally triggered: True> successful
+2026-06-09 09:14:31,024 INFO - DagRun Finished: dag_id=DP_transform_dag, execution_date=2026-06-09 09:14:27.156993+00:00, run_id=manual__2026-06-09T09:14:27.156993+00:00, run_start_date=2026-06-09 09:14:28.270457+00:00, run_end_date=2026-06-09 09:14:31.024219+00:00, run_duration=2.753762, state=success, external_trigger=True, run_type=manual, data_interval_start=2026-06-09 09:14:27.156993+00:00, data_interval_end=2026-06-09 09:14:27.156993+00:00, dag_hash=76c0c941da36d33c66c43a1696a88f0b
+2026-06-09 09:16:23,195 INFO - Resetting orphaned tasks for active dag runs
+2026-06-09 09:21:23,352 INFO - Resetting orphaned tasks for active dag runs
+2026-06-09 09:26:23,619 INFO - Resetting orphaned tasks for active dag runs
+2026-06-09 09:31:23,775 INFO - Resetting orphaned tasks for active dag runs
+2026-06-09 09:36:23,941 INFO - Resetting orphaned tasks for active dag runs
+2026-06-09 09:41:24,108 INFO - Resetting orphaned tasks for active dag runs
+2026-06-09 09:45:45,461 INFO - 1 tasks up for execution:
+	<TaskInstance: Dp_load_dag.load_task manual__2026-06-09T09:45:44.851834+00:00 [scheduled]>
+2026-06-09 09:45:45,463 INFO - DAG Dp_load_dag has 0/16 running and queued tasks
+2026-06-09 09:45:45,464 INFO - Setting the following tasks to queued state:
+	<TaskInstance: Dp_load_dag.load_task manual__2026-06-09T09:45:44.851834+00:00 [scheduled]>
+2026-06-09 09:45:45,465 INFO - Sending TaskInstanceKey(dag_id='Dp_load_dag', task_id='load_task', run_id='manual__2026-06-09T09:45:44.851834+00:00', try_number=1, map_index=-1) to executor with priority 1 and queue default
+2026-06-09 09:45:45,465 INFO - Adding to queue: ['airflow', 'tasks', 'run', 'Dp_load_dag', 'load_task', 'manual__2026-06-09T09:45:44.851834+00:00', '--local', '--subdir', 'DAGS_FOLDER/DP_load_dag.py']
+2026-06-09 09:45:45,468 INFO - Executing command: ['airflow', 'tasks', 'run', 'Dp_load_dag', 'load_task', 'manual__2026-06-09T09:45:44.851834+00:00', '--local', '--subdir', 'DAGS_FOLDER/DP_load_dag.py']
+2026-06-09 09:45:47,550 INFO - Received executor event with state success for task instance TaskInstanceKey(dag_id='Dp_load_dag', task_id='load_task', run_id='manual__2026-06-09T09:45:44.851834+00:00', try_number=1, map_index=-1)
+2026-06-09 09:45:47,553 INFO - TaskInstance Finished: dag_id=Dp_load_dag, task_id=load_task, run_id=manual__2026-06-09T09:45:44.851834+00:00, map_index=-1, run_start_date=2026-06-09 09:45:46.964885+00:00, run_end_date=2026-06-09 09:45:47.158193+00:00, run_duration=0.193308, state=failed, executor_state=success, try_number=1, max_tries=0, job_id=15, pool=default_pool, queue=default, priority_weight=1, operator=BashOperator, queued_dttm=2026-06-09 09:45:45.464466+00:00, queued_by_job_id=2, pid=65020
+2026-06-09 09:45:47,687 ERROR - Marking run <DagRun Dp_load_dag @ 2026-06-09 09:45:44.851834+00:00: manual__2026-06-09T09:45:44.851834+00:00, state:running, queued_at: 2026-06-09 09:45:44.864712+00:00. externally triggered: True> failed
+2026-06-09 09:45:47,687 INFO - DagRun Finished: dag_id=Dp_load_dag, execution_date=2026-06-09 09:45:44.851834+00:00, run_id=manual__2026-06-09T09:45:44.851834+00:00, run_start_date=2026-06-09 09:45:45.444949+00:00, run_end_date=2026-06-09 09:45:47.687775+00:00, run_duration=2.242826, state=failed, external_trigger=True, run_type=manual, data_interval_start=2026-06-09 09:45:44.851834+00:00, data_interval_end=2026-06-09 09:45:44.851834+00:00, dag_hash=b35d8b283c866434f493f1bddb222b33
+2026-06-09 09:46:24,282 INFO - Resetting orphaned tasks for active dag runs
+2026-06-09 09:47:23,548 INFO - 1 tasks up for execution:
+	<TaskInstance: Dp_load_dag.load_task manual__2026-06-09T09:47:22.358856+00:00 [scheduled]>
+2026-06-09 09:47:23,549 INFO - DAG Dp_load_dag has 0/16 running and queued tasks
+2026-06-09 09:47:23,549 INFO - Setting the following tasks to queued state:
+	<TaskInstance: Dp_load_dag.load_task manual__2026-06-09T09:47:22.358856+00:00 [scheduled]>
+2026-06-09 09:47:23,550 INFO - Sending TaskInstanceKey(dag_id='Dp_load_dag', task_id='load_task', run_id='manual__2026-06-09T09:47:22.358856+00:00', try_number=1, map_index=-1) to executor with priority 1 and queue default
+2026-06-09 09:47:23,550 INFO - Adding to queue: ['airflow', 'tasks', 'run', 'Dp_load_dag', 'load_task', 'manual__2026-06-09T09:47:22.358856+00:00', '--local', '--subdir', 'DAGS_FOLDER/DP_load_dag.py']
+2026-06-09 09:47:23,554 INFO - Executing command: ['airflow', 'tasks', 'run', 'Dp_load_dag', 'load_task', 'manual__2026-06-09T09:47:22.358856+00:00', '--local', '--subdir', 'DAGS_FOLDER/DP_load_dag.py']
+2026-06-09 09:47:25,503 INFO - Received executor event with state success for task instance TaskInstanceKey(dag_id='Dp_load_dag', task_id='load_task', run_id='manual__2026-06-09T09:47:22.358856+00:00', try_number=1, map_index=-1)
+2026-06-09 09:47:25,506 INFO - TaskInstance Finished: dag_id=Dp_load_dag, task_id=load_task, run_id=manual__2026-06-09T09:47:22.358856+00:00, map_index=-1, run_start_date=2026-06-09 09:47:24.968860+00:00, run_end_date=2026-06-09 09:47:25.120809+00:00, run_duration=0.151949, state=failed, executor_state=success, try_number=1, max_tries=0, job_id=16, pool=default_pool, queue=default, priority_weight=1, operator=BashOperator, queued_dttm=2026-06-09 09:47:23.549755+00:00, queued_by_job_id=2, pid=65701
+2026-06-09 09:47:26,046 ERROR - Marking run <DagRun Dp_load_dag @ 2026-06-09 09:47:22.358856+00:00: manual__2026-06-09T09:47:22.358856+00:00, state:running, queued_at: 2026-06-09 09:47:22.368792+00:00. externally triggered: True> failed
+2026-06-09 09:47:26,047 INFO - DagRun Finished: dag_id=Dp_load_dag, execution_date=2026-06-09 09:47:22.358856+00:00, run_id=manual__2026-06-09T09:47:22.358856+00:00, run_start_date=2026-06-09 09:47:23.528356+00:00, run_end_date=2026-06-09 09:47:26.047274+00:00, run_duration=2.518918, state=failed, external_trigger=True, run_type=manual, data_interval_start=2026-06-09 09:47:22.358856+00:00, data_interval_end=2026-06-09 09:47:22.358856+00:00, dag_hash=653cd60c99533f053d88b05b5dcf7265
+2026-06-09 09:51:24,746 INFO - Resetting orphaned tasks for active dag runs
+2026-06-09 09:55:07,400 INFO - 1 tasks up for execution:
+	<TaskInstance: Dp_load_dag.load_task manual__2026-06-09T09:55:06.030524+00:00 [scheduled]>
+2026-06-09 09:55:07,400 INFO - DAG Dp_load_dag has 0/16 running and queued tasks
+2026-06-09 09:55:07,401 INFO - Setting the following tasks to queued state:
+	<TaskInstance: Dp_load_dag.load_task manual__2026-06-09T09:55:06.030524+00:00 [scheduled]>
+2026-06-09 09:55:07,402 INFO - Sending TaskInstanceKey(dag_id='Dp_load_dag', task_id='load_task', run_id='manual__2026-06-09T09:55:06.030524+00:00', try_number=1, map_index=-1) to executor with priority 1 and queue default
+2026-06-09 09:55:07,403 INFO - Adding to queue: ['airflow', 'tasks', 'run', 'Dp_load_dag', 'load_task', 'manual__2026-06-09T09:55:06.030524+00:00', '--local', '--subdir', 'DAGS_FOLDER/DP_load_dag.py']
+2026-06-09 09:55:07,408 INFO - Executing command: ['airflow', 'tasks', 'run', 'Dp_load_dag', 'load_task', 'manual__2026-06-09T09:55:06.030524+00:00', '--local', '--subdir', 'DAGS_FOLDER/DP_load_dag.py']
+2026-06-09 09:55:09,283 INFO - Received executor event with state success for task instance TaskInstanceKey(dag_id='Dp_load_dag', task_id='load_task', run_id='manual__2026-06-09T09:55:06.030524+00:00', try_number=1, map_index=-1)
+2026-06-09 09:55:09,286 INFO - TaskInstance Finished: dag_id=Dp_load_dag, task_id=load_task, run_id=manual__2026-06-09T09:55:06.030524+00:00, map_index=-1, run_start_date=2026-06-09 09:55:08.739736+00:00, run_end_date=2026-06-09 09:55:08.870849+00:00, run_duration=0.131113, state=success, executor_state=success, try_number=1, max_tries=0, job_id=17, pool=default_pool, queue=default, priority_weight=1, operator=BashOperator, queued_dttm=2026-06-09 09:55:07.401477+00:00, queued_by_job_id=2, pid=69108
+2026-06-09 09:55:09,467 INFO - Marking run <DagRun Dp_load_dag @ 2026-06-09 09:55:06.030524+00:00: manual__2026-06-09T09:55:06.030524+00:00, state:running, queued_at: 2026-06-09 09:55:06.037350+00:00. externally triggered: True> successful
+2026-06-09 09:55:09,468 INFO - DagRun Finished: dag_id=Dp_load_dag, execution_date=2026-06-09 09:55:06.030524+00:00, run_id=manual__2026-06-09T09:55:06.030524+00:00, run_start_date=2026-06-09 09:55:07.382479+00:00, run_end_date=2026-06-09 09:55:09.467944+00:00, run_duration=2.085465, state=success, external_trigger=True, run_type=manual, data_interval_start=2026-06-09 09:55:06.030524+00:00, data_interval_end=2026-06-09 09:55:06.030524+00:00, dag_hash=af33ff5b9f592c479f5660da9daefbdc
+2026-06-09 09:56:24,846 INFO - Resetting orphaned tasks for active dag runs
+2026-06-09 10:01:24,896 INFO - Resetting orphaned tasks for active dag runs
+2026-06-09 10:06:25,460 INFO - Resetting orphaned tasks for active dag runs
+2026-06-09 10:09:29,674 INFO - 1 tasks up for execution:
+	<TaskInstance: dp_ETL_dag.extract_task manual__2026-06-09T10:09:28.805912+00:00 [scheduled]>
+2026-06-09 10:09:29,674 INFO - DAG dp_ETL_dag has 0/16 running and queued tasks
+2026-06-09 10:09:29,674 INFO - Setting the following tasks to queued state:
+	<TaskInstance: dp_ETL_dag.extract_task manual__2026-06-09T10:09:28.805912+00:00 [scheduled]>
+2026-06-09 10:09:29,676 INFO - Sending TaskInstanceKey(dag_id='dp_ETL_dag', task_id='extract_task', run_id='manual__2026-06-09T10:09:28.805912+00:00', try_number=1, map_index=-1) to executor with priority 3 and queue default
+2026-06-09 10:09:29,676 INFO - Adding to queue: ['airflow', 'tasks', 'run', 'dp_ETL_dag', 'extract_task', 'manual__2026-06-09T10:09:28.805912+00:00', '--local', '--subdir', 'DAGS_FOLDER/basic_etl_dag.py']
+2026-06-09 10:09:29,679 INFO - Executing command: ['airflow', 'tasks', 'run', 'dp_ETL_dag', 'extract_task', 'manual__2026-06-09T10:09:28.805912+00:00', '--local', '--subdir', 'DAGS_FOLDER/basic_etl_dag.py']
+2026-06-09 10:09:32,192 INFO - Received executor event with state success for task instance TaskInstanceKey(dag_id='dp_ETL_dag', task_id='extract_task', run_id='manual__2026-06-09T10:09:28.805912+00:00', try_number=1, map_index=-1)
+2026-06-09 10:09:32,196 INFO - TaskInstance Finished: dag_id=dp_ETL_dag, task_id=extract_task, run_id=manual__2026-06-09T10:09:28.805912+00:00, map_index=-1, run_start_date=2026-06-09 10:09:31.362269+00:00, run_end_date=2026-06-09 10:09:31.739931+00:00, run_duration=0.377662, state=success, executor_state=success, try_number=1, max_tries=0, job_id=18, pool=default_pool, queue=default, priority_weight=3, operator=BashOperator, queued_dttm=2026-06-09 10:09:29.675270+00:00, queued_by_job_id=2, pid=75389
+2026-06-09 10:09:32,359 INFO - 1 tasks up for execution:
+	<TaskInstance: dp_ETL_dag.transform_task manual__2026-06-09T10:09:28.805912+00:00 [scheduled]>
+2026-06-09 10:09:32,359 INFO - DAG dp_ETL_dag has 0/16 running and queued tasks
+2026-06-09 10:09:32,359 INFO - Setting the following tasks to queued state:
+	<TaskInstance: dp_ETL_dag.transform_task manual__2026-06-09T10:09:28.805912+00:00 [scheduled]>
+2026-06-09 10:09:32,360 INFO - Sending TaskInstanceKey(dag_id='dp_ETL_dag', task_id='transform_task', run_id='manual__2026-06-09T10:09:28.805912+00:00', try_number=1, map_index=-1) to executor with priority 2 and queue default
+2026-06-09 10:09:32,361 INFO - Adding to queue: ['airflow', 'tasks', 'run', 'dp_ETL_dag', 'transform_task', 'manual__2026-06-09T10:09:28.805912+00:00', '--local', '--subdir', 'DAGS_FOLDER/basic_etl_dag.py']
+2026-06-09 10:09:32,364 INFO - Executing command: ['airflow', 'tasks', 'run', 'dp_ETL_dag', 'transform_task', 'manual__2026-06-09T10:09:28.805912+00:00', '--local', '--subdir', 'DAGS_FOLDER/basic_etl_dag.py']
+2026-06-09 10:09:34,967 INFO - Received executor event with state success for task instance TaskInstanceKey(dag_id='dp_ETL_dag', task_id='transform_task', run_id='manual__2026-06-09T10:09:28.805912+00:00', try_number=1, map_index=-1)
+2026-06-09 10:09:34,970 INFO - TaskInstance Finished: dag_id=dp_ETL_dag, task_id=transform_task, run_id=manual__2026-06-09T10:09:28.805912+00:00, map_index=-1, run_start_date=2026-06-09 10:09:34.405976+00:00, run_end_date=2026-06-09 10:09:34.536947+00:00, run_duration=0.130971, state=success, executor_state=success, try_number=1, max_tries=0, job_id=19, pool=default_pool, queue=default, priority_weight=2, operator=PythonOperator, queued_dttm=2026-06-09 10:09:32.359943+00:00, queued_by_job_id=2, pid=75426
+2026-06-09 10:09:35,122 INFO - 1 tasks up for execution:
+	<TaskInstance: dp_ETL_dag.load_task manual__2026-06-09T10:09:28.805912+00:00 [scheduled]>
+2026-06-09 10:09:35,123 INFO - DAG dp_ETL_dag has 0/16 running and queued tasks
+2026-06-09 10:09:35,123 INFO - Setting the following tasks to queued state:
+	<TaskInstance: dp_ETL_dag.load_task manual__2026-06-09T10:09:28.805912+00:00 [scheduled]>
+2026-06-09 10:09:35,124 INFO - Sending TaskInstanceKey(dag_id='dp_ETL_dag', task_id='load_task', run_id='manual__2026-06-09T10:09:28.805912+00:00', try_number=1, map_index=-1) to executor with priority 1 and queue default
+2026-06-09 10:09:35,124 INFO - Adding to queue: ['airflow', 'tasks', 'run', 'dp_ETL_dag', 'load_task', 'manual__2026-06-09T10:09:28.805912+00:00', '--local', '--subdir', 'DAGS_FOLDER/basic_etl_dag.py']
+2026-06-09 10:09:35,127 INFO - Executing command: ['airflow', 'tasks', 'run', 'dp_ETL_dag', 'load_task', 'manual__2026-06-09T10:09:28.805912+00:00', '--local', '--subdir', 'DAGS_FOLDER/basic_etl_dag.py']
+2026-06-09 10:09:37,434 INFO - Received executor event with state success for task instance TaskInstanceKey(dag_id='dp_ETL_dag', task_id='load_task', run_id='manual__2026-06-09T10:09:28.805912+00:00', try_number=1, map_index=-1)
+2026-06-09 10:09:37,438 INFO - TaskInstance Finished: dag_id=dp_ETL_dag, task_id=load_task, run_id=manual__2026-06-09T10:09:28.805912+00:00, map_index=-1, run_start_date=2026-06-09 10:09:36.840136+00:00, run_end_date=2026-06-09 10:09:36.977879+00:00, run_duration=0.137743, state=success, executor_state=success, try_number=1, max_tries=0, job_id=20, pool=default_pool, queue=default, priority_weight=1, operator=BashOperator, queued_dttm=2026-06-09 10:09:35.123622+00:00, queued_by_job_id=2, pid=75439
+2026-06-09 10:09:37,574 INFO - Marking run <DagRun dp_ETL_dag @ 2026-06-09 10:09:28.805912+00:00: manual__2026-06-09T10:09:28.805912+00:00, state:running, queued_at: 2026-06-09 10:09:28.822425+00:00. externally triggered: True> successful
+2026-06-09 10:09:37,574 INFO - DagRun Finished: dag_id=dp_ETL_dag, execution_date=2026-06-09 10:09:28.805912+00:00, run_id=manual__2026-06-09T10:09:28.805912+00:00, run_start_date=2026-06-09 10:09:29.649883+00:00, run_end_date=2026-06-09 10:09:37.574693+00:00, run_duration=7.92481, state=success, external_trigger=True, run_type=manual, data_interval_start=2026-06-09 10:09:28.805912+00:00, data_interval_end=2026-06-09 10:09:28.805912+00:00, dag_hash=eb0175340a39472640d3a2dda652bbbf
+2026-06-09 10:11:25,596 INFO - Resetting orphaned tasks for active dag runs
+2026-06-09 10:16:25,756 INFO - Resetting orphaned tasks for active dag runs
+2026-06-09 10:21:25,924 INFO - Resetting orphaned tasks for active dag runs
+2026-06-09 10:26:26,092 INFO - Resetting orphaned tasks for active dag runs
+2026-06-09 10:31:26,254 INFO - Resetting orphaned tasks for active dag runs
+2026-06-09 10:36:26,411 INFO - Resetting orphaned tasks for active dag runs
